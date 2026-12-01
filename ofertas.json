@@ -1,6 +1,33 @@
 {
- "atualizado": "2026-11-30T21:30-03:00",
+ "atualizado": "2026-12-01T04:00-03:00",
  "ofertas": [
+  {
+   "nome": "Jogo Final Fantasy Tactics The Ivalice Chronicles, PS5 - SE000279PS5",
+   "preco": 185.9,
+   "antes": 278.91,
+   "link": "https://www.awin1.com/pclick.php?p=42232200107&a=3165278&m=17729",
+   "imagem": "http://images3.kabum.com.br/produtos/fotos/920393/jogo-final-fantasy-tatics-the-ivalice-chronicles-ps5-se000279ps5_1756304370_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-01T04:00-03:00"
+  },
+  {
+   "nome": "Headset Gamer Fifine AmpliGame H16, 7.1 Surround, Microfone com Cancelamento de Ruído, para PC/PS/MAC, Preto - H16",
+   "preco": 279.99,
+   "antes": 429.99,
+   "link": "https://www.awin1.com/pclick.php?p=43125430205&a=3165278&m=17729",
+   "imagem": "http://images1.kabum.com.br/produtos/fotos/910581/headset-gamer-fifine-ampligame-h16-7-1-surround-microfone-com-cancelamento-de-ruido-para-pc-ps-mac-preto-h16_1758561523_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-01T04:00-03:00"
+  },
+  {
+   "nome": "Teclado Magnético Gamer Attack Shark X68 HE, Rapid Trigger, 8000Hz, 0.01mm, 65%, Black, Preto - AS-X68HE-BK",
+   "preco": 249.99,
+   "antes": 399.99,
+   "link": "https://www.awin1.com/pclick.php?p=45896619061&a=3165278&m=17729",
+   "imagem": "http://images7.kabum.com.br/produtos/fotos/904387/teclado-magnetico-gamer-attack-shark-x68-he-rapid-trigger-8000hz-0-01mm-65-black-preto-as-x68he-bk_1772800108_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-01T04:00-03:00"
+  },
   {
    "nome": "Placa-Mãe ASUS B850M AYW GAMING WIFI, AMD AM5, mATX, DDR5, Wi-Fi 6, Preto - 90MB1LW0-M0EAY0",
    "preco": 949.99,
@@ -155,15 +182,6 @@
    "quando": "2026-11-30T14:30-03:00"
   },
   {
-   "nome": "Headset Gamer Fifine AmpliGame H16, 7.1 Surround, Microfone com Cancelamento de Ruído, para PC/PS/MAC, Preto - H16",
-   "preco": 279.99,
-   "antes": 429.99,
-   "link": "https://www.awin1.com/pclick.php?p=43125430205&a=3165278&m=17729",
-   "imagem": "http://images1.kabum.com.br/produtos/fotos/910581/headset-gamer-fifine-ampligame-h16-7-1-surround-microfone-com-cancelamento-de-ruido-para-pc-ps-mac-preto-h16_1758561523_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-11-30T14:30-03:00"
-  },
-  {
    "nome": "Placa-Mãe MSI B550 Gaming WiFi6E, AMD AM4, ATX, DDR4, Wi-Fi 6E, Bluetooth 5.3, Preto e Prata - B550 GAMING WIFI6E",
    "preco": 777.99,
    "antes": 1199.99,
@@ -196,24 +214,6 @@
    "antes": 169.99,
    "link": "https://www.awin1.com/pclick.php?p=35944589048&a=3165278&m=17729",
    "imagem": "http://images8.kabum.com.br/produtos/fotos/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793_1781792020_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-11-30T14:30-03:00"
-  },
-  {
-   "nome": "Headset Gamer Fifine Ampligame H6X, RGB, 7.1 Surround, 50mm, USB, PC, Móvel e Console, branco - H6XW",
-   "preco": 139.99,
-   "antes": 299.99,
-   "link": "https://www.awin1.com/pclick.php?p=43213693821&a=3165278&m=17729",
-   "imagem": "http://images0.kabum.com.br/produtos/fotos/529720/headset-gamer-fifine-ampligame-h6x-rgb-7-1-surround-50mm-usb-pc-movel-e-console-branco-h6xw_1721139714_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-11-30T14:30-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Lofree Touch PBT Wireless, OE909 - 1.01.021.0003XQ",
-   "preco": 389.99,
-   "antes": 899.99,
-   "link": "https://www.awin1.com/pclick.php?p=45359694178&a=3165278&m=17729",
-   "imagem": "http://images0.kabum.com.br/produtos/fotos/997030/mouse-gamer-lofree-touch-pbt-wireless-oe909-1-01-021-0003xq_1785344275_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-11-30T14:30-03:00"
   }
