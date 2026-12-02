@@ -1,6 +1,24 @@
 {
- "atualizado": "2026-12-01T20:30-03:00",
+ "atualizado": "2026-12-02T03:00-03:00",
  "ofertas": [
+  {
+   "nome": "Mouse Gamer Redragon Plank, RGB, 16000 DPI, 9 Botões, Preto - M812-RGB",
+   "preco": 99.99,
+   "antes": 125.9,
+   "link": "https://www.awin1.com/pclick.php?p=41815273079&a=3165278&m=17729",
+   "imagem": "http://images2.kabum.com.br/produtos/fotos/619322/mouse-gamer-redragon-plank-rgb-16000-dpi-9-botoes-preto-m812-rgb_1751457825_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-02T03:00-03:00"
+  },
+  {
+   "nome": "Processador Intel Core i7-14700F, 2.1GHz (5.40 GHz Max Turbo), Cache 33MB, 20 Núcleos, 28 Threads, LGA 1700, Sem Vídeo I",
+   "preco": 1899.99,
+   "antes": 2999.99,
+   "link": "https://www.awin1.com/pclick.php?p=42331991736&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/904660/processador-intel-core-i7-14700f-ate-5-40-ghz-cache-33mb-nucleos-20-threads-28-bx8071514700f_1754573038_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-02T03:00-03:00"
+  },
   {
    "nome": "Mouse Gamer Sem Fio HyperX Mouse Haste 2 Core Wireless, Preto - 8R2E6AA",
    "preco": 259.99,
@@ -198,24 +216,6 @@
    "imagem": "http://images1.kabum.com.br/produtos/fotos/910581/headset-gamer-fifine-ampligame-h16-7-1-surround-microfone-com-cancelamento-de-ruido-para-pc-ps-mac-preto-h16_1758561523_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-01T04:00-03:00"
-  },
-  {
-   "nome": "Teclado Magnético Gamer Attack Shark X68 HE, Rapid Trigger, 8000Hz, 0.01mm, 65%, Black, Preto - AS-X68HE-BK",
-   "preco": 249.99,
-   "antes": 399.99,
-   "link": "https://www.awin1.com/pclick.php?p=45896619061&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/904387/teclado-magnetico-gamer-attack-shark-x68-he-rapid-trigger-8000hz-0-01mm-65-black-preto-as-x68he-bk_1772800108_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-01T04:00-03:00"
-  },
-  {
-   "nome": "Placa-Mãe ASUS B850M AYW GAMING WIFI, AMD AM5, mATX, DDR5, Wi-Fi 6, Preto - 90MB1LW0-M0EAY0",
-   "preco": 949.99,
-   "antes": 1649.9,
-   "link": "https://www.awin1.com/pclick.php?p=43491886541&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/942936/placa-mae-asus-b850m-ayw-gaming-wifi-amd-am5-matx-ddr5-wi-fi-6-preto-90mb1lw0-m0eay0_1761051303_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-11-30T21:30-03:00"
   }
  ]
 }
