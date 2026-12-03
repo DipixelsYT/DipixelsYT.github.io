@@ -1,6 +1,96 @@
 {
- "atualizado": "2026-12-03T02:30-03:00",
+ "atualizado": "2026-12-03T15:30-03:00",
  "ofertas": [
+  {
+   "nome": "Placa-Mãe ASUS Pro WS WRX90E-SAGE SE, AMD sTR5, WRX90, DDR5, Preto - 90MB1FW0-M0EAY0",
+   "preco": 12299.99,
+   "antes": 15829.9,
+   "link": "https://www.awin1.com/pclick.php?p=46880602723&a=3165278&m=17729",
+   "imagem": "http://images7.kabum.com.br/produtos/fotos/523257/placa-mae-asus-pro-ws-wrx90e-sage-se-amd-str5-wrx90-ddr5-90mb1fw0-m0eay0_1720810450_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-03T15:30-03:00"
+  },
+  {
+   "nome": "Placa-Mãe ASUS TUF GAMING B760-PLUS WIFI, INTEL, B760, ATX, DDR5, Preto - 90MB1ER0-M0EAY0",
+   "preco": 1299.99,
+   "antes": 1719.9,
+   "link": "https://www.awin1.com/pclick.php?p=46863323408&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/521058/placa-mae-asus-tuf-gaming-b760-plus-wifi-intel-b760-atx-ddr5-90mb1er0-m0eay0_1720798127_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-03T15:30-03:00"
+  },
+  {
+   "nome": "Placa-Mãe MSI PRO B850M-P WIFI, AMD, AM5, Micro-ATX, DDR5, Wi-Fi - PROB850MPWIFI",
+   "preco": 1276.99,
+   "antes": 1699.99,
+   "link": "https://www.awin1.com/pclick.php?p=43942818286&a=3165278&m=17729",
+   "imagem": "http://images2.kabum.com.br/produtos/fotos/941252/placa-mae-msi-pro-b850m-p-wifi-amd-am5-micro-atx-ddr5-wi-fi-prob850mpwifi_1770727096_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-03T15:30-03:00"
+  },
+  {
+   "nome": "Placa-Mãe MSI Pro B760M-E, Intel LGA 1700, M-ATX, DDR4, Preto - PRO B760M-E DDR4",
+   "preco": 599.99,
+   "antes": 808.98,
+   "link": "https://www.awin1.com/pclick.php?p=38274448761&a=3165278&m=17729",
+   "imagem": "http://images9.kabum.com.br/produtos/fotos/524349/placa-mae-msi-pro-b760m-e-intel-lga-1700-m-atx-dd5-pro-b760m-e-ddr4_1719945686_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-03T15:30-03:00"
+  },
+  {
+   "nome": "Monitor Gamer ASUS ROG Strix OLED 27\", QHD, 280Hz, 0.03ms, QD-OLED, G-SYNC, Adaptive-Sync, HDR10, A.I. Assistant Technol",
+   "preco": 4099.99,
+   "antes": 5599.99,
+   "link": "https://www.awin1.com/pclick.php?p=44531639473&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/985710/monitor-gamer-asus-rog-strix-oled-27-qhd-280hz-0-03ms-qd-oled-g-sync-adaptive-sync-hdr10-a-i-assistant-technology-xg27acdms_1779197644_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-03T15:30-03:00"
+  },
+  {
+   "nome": "Placa Mãe Gigabyte B860M GAMING WIFI6, Intel, Micro ATX, DDR5, RGB, Wi-Fi 6, Bluetooth, Branco - B86MGMW-00-G10",
+   "preco": 999.99,
+   "antes": 1369.9,
+   "link": "https://www.awin1.com/pclick.php?p=46674386392&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/723248/placa-mae-gigabyte-b860m-gaming-wifi6-intel-micro-atx-ddr5-rgb-wi-fi-6-bluetooth-preto-b86mgmw-00_1751037750_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-03T15:30-03:00"
+  },
+  {
+   "nome": "Placa-Mãe MSI X870E GAMING PLUS WIFI, AMD, AM5, ATX, DDR5, Wi-Fi - X870EGPW",
+   "preco": 2029.99,
+   "antes": 2899.99,
+   "link": "https://www.awin1.com/pclick.php?p=43828748920&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/941248/placa-mae-msi-x870e-gaming-plus-wifi-amd-am5-atx-ddr5-wi-fi-x870egpw_1765807242_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-03T15:30-03:00"
+  },
+  {
+   "nome": "Placa de Vídeo Gigabyte RTX 5070 Ti EAGLE OC ICE SFF 16G NVIDIA GeForce, 16GB GDDR7, 256bits, RGB, DLSS, Ray Tracing - 9",
+   "preco": 9999.99,
+   "antes": 14999.99,
+   "link": "https://www.awin1.com/pclick.php?p=46784741439&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/714566/placa-de-video-rtx-5070-ti-eagle-oc-ice-sff-16g-gigabyte-nvidia-geforce-16gb-gddr7-256bits-rgb-dlss-ray-tracing-9vn507teoi-00-g10_1739884048_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-03T15:30-03:00"
+  },
+  {
+   "nome": "Processador AMD Ryzen 5 8400F, 4.2 GHz (4.7 GHz Max Turbo), Cache 22MB, 6 Núcleos, 12 Threads, AM5, Sem Vídeo Integrado ",
+   "preco": 759.99,
+   "antes": 1175.75,
+   "link": "https://www.awin1.com/pclick.php?p=37807213506&a=3165278&m=17729",
+   "imagem": "http://images7.kabum.com.br/produtos/fotos/571927/processador-amd-ryzen-5-8400f-4-2-ghz-4-7-ghz-max-turbo-cache-22mb-am5-6-nucleos-12-threads-100-100001591box_1715700198_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-03T15:30-03:00"
+  },
+  {
+   "nome": "Placa-Mãe Gigabyte X870 AORUS ELITE WIFI7 ICE, AMD AM5, ATX, DDR5, LED RGB, Bluetooth, Wi-Fi 7, Branco - X870 A ELITE WF",
+   "preco": 2199.99,
+   "antes": 3944.99,
+   "link": "https://www.awin1.com/pclick.php?p=46674386386&a=3165278&m=17729",
+   "imagem": "http://images2.kabum.com.br/produtos/fotos/630282/placa-mae-gigabyte-x870-aorus-elite-wifi7-ice-amd-am5-atx-ddr5-led-rgb-bluetooth-wi-fi-7-x870-a-elite-wf7-ice_1729853040_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-03T15:30-03:00"
+  },
   {
    "nome": "Teclado Sem Fio Mecânico Gamer Logitech G515, RGB, Bluetooth, com Design TKL,Tecnologia Lightspeed, Branco - 920-012535",
    "preco": 699.99,
@@ -119,15 +209,6 @@
    "quando": "2026-12-02T13:30-03:00"
   },
   {
-   "nome": "Processador AMD Ryzen 5 8400F, 4.2 GHz (4.7 GHz Max Turbo), Cache 22MB, 6 Núcleos, 12 Threads, AM5, Sem Vídeo Integrado ",
-   "preco": 759.99,
-   "antes": 1175.75,
-   "link": "https://www.awin1.com/pclick.php?p=37807213506&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/571927/processador-amd-ryzen-5-8400f-4-2-ghz-4-7-ghz-max-turbo-cache-22mb-am5-6-nucleos-12-threads-100-100001591box_1715700198_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-02T13:30-03:00"
-  },
-  {
    "nome": "Processador Intel Core Ultra 7 265KF, 3.9GHz (5.5GHz Turbo), Cache 30MB, 20 Núcleos, 20 Threads, LGA 1851, Sem Vídeo Int",
    "preco": 1859.99,
    "antes": 2942.63,
@@ -135,87 +216,6 @@
    "imagem": "http://images9.kabum.com.br/produtos/fotos/645179/processador-intel-core-ultra-7-265kf-5-5ghz-ate-20-nucleos-com-suporte-a-pcie-5-0-e-4-0-e-suporte-a-ddr5-bx80768265kf_1728592999_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-02T13:30-03:00"
-  },
-  {
-   "nome": "Memória RAM Corsair Vengeance RGB Pro, 16GB (2x8GB), 2666MHz, DDR4, CL16, Preto - CMW16GX4M2A2666C16",
-   "preco": 999.99,
-   "antes": 1599.99,
-   "link": "https://www.awin1.com/pclick.php?p=36216201781&a=3165278&m=17729",
-   "imagem": "http://images9.kabum.com.br/produtos/fotos/97099/97099_1528987943_index_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-02T13:30-03:00"
-  },
-  {
-   "nome": "Teclado Mecânico Gamer Attack Shark X87, TKL, RGB, Star Black, Preto - AS-X87-STAR-BK",
-   "preco": 209.99,
-   "antes": 369.99,
-   "link": "https://www.awin1.com/pclick.php?p=46433359185&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/904376/teclado-mecanico-gamer-attack-shark-x87-star-black_1771441249_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-02T13:30-03:00"
-  },
-  {
-   "nome": "Headset Gamer Razer BlackShark V2 X, Drivers 50mm, 3.5mm, Preto - RZ04-03241000",
-   "preco": 339.99,
-   "antes": 599.99,
-   "link": "https://www.awin1.com/pclick.php?p=46007258386&a=3165278&m=17729",
-   "imagem": "http://images0.kabum.com.br/produtos/fotos/910420/headset-gamer-razer-blackshark-v2-x-drivers-50mm-3-5mm-preto-rz0403241000_1785265049_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-02T13:30-03:00"
-  },
-  {
-   "nome": "Air Cooler MACH1 ARTIC, Digital, ARGB, AMD e Intel, 120mm, Preto - B60-DIG-ARGB V2",
-   "preco": 169.99,
-   "antes": 299.99,
-   "link": "https://www.awin1.com/pclick.php?p=44751051209&a=3165278&m=17729",
-   "imagem": "http://images8.kabum.com.br/produtos/fotos/912548/air-cooler-mach1-artic-digital-argb-amd-e-intel-120mm-preto-b60-dig-argb-v2_1777291508_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-02T13:30-03:00"
-  },
-  {
-   "nome": "Monitor Gamer Gigabyte 25\", FHD, 200Hz, 1ms, IPS, VRR, FreeSync Premium, HDR 10, Alto-falante Embutido - GS25F2-SA",
-   "preco": 799.99,
-   "antes": 1599.99,
-   "link": "https://www.awin1.com/pclick.php?p=41438403595&a=3165278&m=17729",
-   "imagem": "http://images3.kabum.com.br/produtos/fotos/699153/monitor-gamer-gigabyte-25-fhd-200hz-1ms-ips-vrr-freesync-premium-hdr-10-alto-falante-embutido-gs25f2-sa_1790009604_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-02T13:30-03:00"
-  },
-  {
-   "nome": "Mouse Gamer sem Fio Razer Viper V3 Pro, Wireless, Ergonômico para Esports, Preto - RZ0105120100",
-   "preco": 699.99,
-   "antes": 2599.99,
-   "link": "https://www.awin1.com/pclick.php?p=46418473769&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/641737/mouse-gamer-sem-fio-razer-viper-v3-pro-wireless-ergonomico-para-esports-preto-rz0105120100-_1743076028_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-02T13:30-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Redragon Plank, RGB, 16000 DPI, 9 Botões, Preto - M812-RGB",
-   "preco": 99.99,
-   "antes": 125.9,
-   "link": "https://www.awin1.com/pclick.php?p=41815273079&a=3165278&m=17729",
-   "imagem": "http://images2.kabum.com.br/produtos/fotos/619322/mouse-gamer-redragon-plank-rgb-16000-dpi-9-botoes-preto-m812-rgb_1751457825_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-02T03:00-03:00"
-  },
-  {
-   "nome": "Processador Intel Core i7-14700F, 2.1GHz (5.40 GHz Max Turbo), Cache 33MB, 20 Núcleos, 28 Threads, LGA 1700, Sem Vídeo I",
-   "preco": 1899.99,
-   "antes": 2999.99,
-   "link": "https://www.awin1.com/pclick.php?p=42331991736&a=3165278&m=17729",
-   "imagem": "http://images0.kabum.com.br/produtos/fotos/904660/processador-intel-core-i7-14700f-ate-5-40-ghz-cache-33mb-nucleos-20-threads-28-bx8071514700f_1754573038_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-02T03:00-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Sem Fio HyperX Mouse Haste 2 Core Wireless, Preto - 8R2E6AA",
-   "preco": 259.99,
-   "antes": 379.99,
-   "link": "https://www.awin1.com/pclick.php?p=45483875789&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/690207/mouse-gamer-sem-fio-hyperx-mouse-haste-2-core-wireless-preto-8r2e6aa_1735039888_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-01T20:30-03:00"
   }
  ]
 }
