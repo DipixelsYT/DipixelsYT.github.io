@@ -1,6 +1,96 @@
 {
- "atualizado": "2026-12-08T10:00-03:00",
+ "atualizado": "2026-12-08T13:30-03:00",
  "ofertas": [
+  {
+   "nome": "Tablet Lenovo Idea Tab Pro, 8GB RAM, 128GB, 13\" 3.5K 144Hz, Android 16, Wi-Fi, Caneta + Teclado - ZAHD0824BR",
+   "preco": 3394.99,
+   "antes": 4999.0,
+   "link": "https://www.awin1.com/pclick.php?p=46344109295&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/1075018/tablet-lenovo-idea-tab-pro-8gb-ram-128gb-13-3-5k-144hz-android-16-wi-fi-caneta-teclado-zahd0824br_1793821180_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T13:30-03:00"
+  },
+  {
+   "nome": "Air Cooler MACH1 STORM DIGITAL, AMD e Intel, 120mm, Branco - B40 DIG WH V2",
+   "preco": 126.99,
+   "antes": 189.99,
+   "link": "https://www.awin1.com/pclick.php?p=44735595139&a=3165278&m=17729",
+   "imagem": "http://images3.kabum.com.br/produtos/fotos/912553/air-cooler-mach1-storm-digital-amd-e-intel-120mm-branco-b40-dig-wh-v2_1777307271_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T13:30-03:00"
+  },
+  {
+   "nome": "Headset Gamer Sem Fio Logitech G733 7.1 Dolby Surround RGB LIGHTSYNC, Blue VOICE para PC e PlayStation, Preto - 981-0008",
+   "preco": 799.99,
+   "antes": 1199.99,
+   "link": "https://www.awin1.com/pclick.php?p=44700475580&a=3165278&m=17729",
+   "imagem": "http://images7.kabum.com.br/produtos/fotos/120487/headset-gamer-sem-fio-logitech-g733-rgb-lightsync-7-1-dolby-surround-com-blue-voice-preto-981-000863_1612874214_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T13:30-03:00"
+  },
+  {
+   "nome": "Teclado Magnético Gamer Attack Shark X82 HE, 75%, Rapid Trigger, 8000Hz, 0.01mm, Contour Line, Preto e Cinza - AS-X82HE-",
+   "preco": 279.99,
+   "antes": 429.99,
+   "link": "https://www.awin1.com/pclick.php?p=45908074862&a=3165278&m=17729",
+   "imagem": "http://images7.kabum.com.br/produtos/fotos/904397/teclado-magnetico-gamer-attack-shark-x82-he-75-rapid-trigger-8000hz-0-01mm-contour-line-preto-e-cinza-as-x82he-cl_1772799602_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T13:30-03:00"
+  },
+  {
+   "nome": "Monitor Gamer LG UltraGear 32G403B, 32\", FHD, 144Hz, 1ms MBR, FreeSync, HDR10, sRGB 99%, HDMI, DisplayPort, Alto-Falante",
+   "preco": 899.99,
+   "antes": 1399.99,
+   "link": "https://www.awin1.com/pclick.php?p=46451325991&a=3165278&m=17729",
+   "imagem": "http://images4.kabum.com.br/produtos/fotos/1071874/monitor-gamer-lg-ultragear-32g403b-31-5-va-full-hd-180hz-1ms-freesync-hdr10-hdmi-displayport-preto-32g403b_1793023746_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T13:30-03:00"
+  },
+  {
+   "nome": "Processador Intel Core i7-14700F, 2.1GHz (5.40 GHz Max Turbo), Cache 33MB, 20 Núcleos, 28 Threads, LGA 1700, Sem Vídeo I",
+   "preco": 1899.99,
+   "antes": 2999.99,
+   "link": "https://www.awin1.com/pclick.php?p=42331991736&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/904660/processador-intel-core-i7-14700f-ate-5-40-ghz-cache-33mb-nucleos-20-threads-28-bx8071514700f_1754573038_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T13:30-03:00"
+  },
+  {
+   "nome": "Headset Gamer Razer Kaira X, Para Xbox e PC, Drivers 50, Microfone Cardioide, Preto - RZ0403970100R",
+   "preco": 509.99,
+   "antes": 839.99,
+   "link": "https://www.awin1.com/pclick.php?p=41320807829&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/797576/headset-gamer-razer-kaira-x-para-xbox-e-pc-drivers-50-microfone-cardioide-preto-rz0403970100r_1747338022_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T13:30-03:00"
+  },
+  {
+   "nome": "Kit Gamer Redragon RGB, Headset Lamia 2, Drivers 40mm + Teclado Kumara, Switch Outemu Brown, ABNT2 + Mouse Cobra, 12400 ",
+   "preco": 329.99,
+   "antes": 559.99,
+   "link": "https://www.awin1.com/pclick.php?p=38599780173&a=3165278&m=17729",
+   "imagem": "http://images1.kabum.com.br/produtos/fotos/405991/kit-gamer-redragon-rgb-headset-lamia-2-drivers-40mm-teclado-kumara-switch-outemu-brown-abnt2-mouse-cobra-12400-dpi-branco-s125w_1685478861_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T13:30-03:00"
+  },
+  {
+   "nome": "Mouse Gamer Sem Fio Razer Viper V3 HyperSpeed, 30000 DPI, Preto - RZ01-04910100",
+   "preco": 379.99,
+   "antes": 899.99,
+   "link": "https://www.awin1.com/pclick.php?p=44022936299&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/988976/mouse-gamer-sem-fio-razer-viper-v3-hyperspeed-30000-dpi-preto-rz01-04910100_1771533346_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T13:30-03:00"
+  },
+  {
+   "nome": "Mouse Gamer Sem Fio Attack Shark X8SE, 25000 DPI, Switch Huano, Tri-Mode Wireless Bluetooth USB-C, Berry Red - X8SE",
+   "preco": 119.99,
+   "antes": 299.99,
+   "link": "https://www.awin1.com/pclick.php?p=45182444193&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/998716/mouse-gamer-sem-fio-attack-shark-x8-se-berry-red_1781012095_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T13:30-03:00"
+  },
   {
    "nome": "Console Sony PlayStation 5, Edição Digital, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais",
    "preco": 4461.03,
@@ -25,15 +115,6 @@
    "antes": 1999.99,
    "link": "https://www.awin1.com/pclick.php?p=46418473862&a=3165278&m=17729",
    "imagem": "http://images8.kabum.com.br/produtos/fotos/998458/mouse-gamer-sem-fio-razer-viper-v4-pro-50000-dpi-ultra-leve-polling-8k-preto-rz01-05630100_1785510550_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-08T03:30-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Sem Fio Attack Shark X8SE, 25000 DPI, Switch Huano, Tri-Mode Wireless Bluetooth USB-C, Berry Red - X8SE",
-   "preco": 119.99,
-   "antes": 299.99,
-   "link": "https://www.awin1.com/pclick.php?p=45182444193&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/998716/mouse-gamer-sem-fio-attack-shark-x8-se-berry-red_1781012095_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-08T03:30-03:00"
   },
@@ -92,15 +173,6 @@
    "quando": "2026-12-07T21:00-03:00"
   },
   {
-   "nome": "Kit Gamer Redragon RGB, Headset Lamia 2, Drivers 40mm + Teclado Kumara, Switch Outemu Brown, ABNT2 + Mouse Cobra, 12400 ",
-   "preco": 299.99,
-   "antes": 559.99,
-   "link": "https://www.awin1.com/pclick.php?p=38599780173&a=3165278&m=17729",
-   "imagem": "http://images1.kabum.com.br/produtos/fotos/405991/kit-gamer-redragon-rgb-headset-lamia-2-drivers-40mm-teclado-kumara-switch-outemu-brown-abnt2-mouse-cobra-12400-dpi-branco-s125w_1685478861_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T21:00-03:00"
-  },
-  {
    "nome": "Kit Gamer Razer Game on Mouse Deathadder Essential, 6400 DPI + Headset Kraken X Lite + Mouse Bungee V3 Chroma, Preto - R",
    "preco": 399.99,
    "antes": 819.99,
@@ -142,69 +214,6 @@
    "antes": 19999.99,
    "link": "https://www.awin1.com/pclick.php?p=46938301594&a=3165278&m=17729",
    "imagem": "http://images1.kabum.com.br/produtos/fotos/1084471/placa-de-video-gigabyte-aorus-geforce-rtx-5070-ti-infinity-16gb-gddr7-gv-n507taorus-if-16gd_1795450590_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T14:00-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Sem Fio Machenike M7 Pro, RGB, 26000 DPI, 6 Botões, Wireless, Preto - M720PBR",
-   "preco": 209.99,
-   "antes": 399.99,
-   "link": "https://www.awin1.com/pclick.php?p=41204509143&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/540946/mouse-gamer-sem-fio-machenike-m7-pro-rgb-26000-dpi-6-botoes-wireless-preto-m720pbr_1754572049_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T14:00-03:00"
-  },
-  {
-   "nome": "Water Cooler NZXT Kraken 240 RGB, 240mm, AMD/Intel, Branco - RL-KR240-W1",
-   "preco": 569.99,
-   "antes": 1109.9,
-   "link": "https://www.awin1.com/pclick.php?p=37335180724&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/415797/water-cooler-nzxt-kraken-240-rgb-240mm1-54in-display-rgb-controller-e-rgb-fans-branco-rl-kr240-w1_1685723095_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T14:00-03:00"
-  },
-  {
-   "nome": "Air Cooler MACH1 TYPHOON ARGB, AMD e Intel, 120mm, Branco - A60-H-ARGB",
-   "preco": 132.99,
-   "antes": 263.99,
-   "link": "https://www.awin1.com/pclick.php?p=44745526989&a=3165278&m=17729",
-   "imagem": "http://images5.kabum.com.br/produtos/fotos/912545/air-cooler-mach1-typhoon-argb-amd-e-intel-120mm-branco-a60-h-argb_1777047686_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T14:00-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Corsair Harpoon PRO, RGB, 6 Botões, 12000DPI, Preto - CH-9301111-NA",
-   "preco": 149.99,
-   "antes": 299.99,
-   "link": "https://www.awin1.com/pclick.php?p=45882906207&a=3165278&m=17729",
-   "imagem": "http://images9.kabum.com.br/produtos/fotos/102439/mouse-gamer-corsair-harpoon-rgb-6-botoes-12000dpi-ch-9301111_mouse-gamer-corsair-harpoon-rgb-6-botoes-12000dpi-ch-9301111_1562326464_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T14:00-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Sem Fio Razer Viper V3 HyperSpeed, 30000 DPI, Preto - RZ01-04910100",
-   "preco": 379.99,
-   "antes": 899.99,
-   "link": "https://www.awin1.com/pclick.php?p=44022936299&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/988976/mouse-gamer-sem-fio-razer-viper-v3-hyperspeed-30000-dpi-preto-rz01-04910100_1771533346_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T14:00-03:00"
-  },
-  {
-   "nome": "Mouse Gamer sem Fio Razer Viper V3 Pro, Wireless, Ergonômico para Esports, Preto - RZ0105120100",
-   "preco": 799.99,
-   "antes": 2599.99,
-   "link": "https://www.awin1.com/pclick.php?p=46418473769&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/641737/mouse-gamer-sem-fio-razer-viper-v3-pro-wireless-ergonomico-para-esports-preto-rz0105120100-_1743076028_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T14:00-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Rise Mode Laser Pro Black RGB, 16000 DPI, 10 Botões, Preto - RM-MG-LP-B",
-   "preco": 89.99,
-   "antes": 299.99,
-   "link": "https://www.awin1.com/pclick.php?p=44179843631&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/752836/mouse-gamer-rise-mode-laser-pro-black-rgb-16000-dpi-10-botoes-preto-rm-mg-lp-b_1773140431_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-07T14:00-03:00"
   }
