@@ -1,6 +1,15 @@
 {
- "atualizado": "2026-12-08T03:30-03:00",
+ "atualizado": "2026-12-08T10:00-03:00",
  "ofertas": [
+  {
+   "nome": "Console Sony PlayStation 5, Edição Digital, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais",
+   "preco": 4461.03,
+   "antes": 5099.0,
+   "link": "https://www.awin1.com/pclick.php?p=47005259496&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/934760/console-sony-playstation-5-edicao-digital-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais_1760735354_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T10:00-03:00"
+  },
   {
    "nome": "Processador Intel Core i5-12600K, 3.7GHz (4.9GHz Max Turbo), Cache 20MB, 10 Núcleos, 16 Threads, LGA 1700, Com Vídeo Int",
    "preco": 1099.99,
@@ -198,24 +207,6 @@
    "imagem": "http://images6.kabum.com.br/produtos/fotos/752836/mouse-gamer-rise-mode-laser-pro-black-rgb-16000-dpi-10-botoes-preto-rm-mg-lp-b_1773140431_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-07T14:00-03:00"
-  },
-  {
-   "nome": "Fonte CORSAIR RM1000e, 1000W, Full Modular ATX 3.1 e PCIe 5.1, Eficiência Cybenetics Gold, Baixo ruído, Preto - CP-90202",
-   "preco": 1099.99,
-   "antes": 1199.99,
-   "link": "https://www.awin1.com/pclick.php?p=45601028228&a=3165278&m=17729",
-   "imagem": "http://images1.kabum.com.br/produtos/fotos/717501/fonte-corsair-rm1000e-1000w-platinum-full-modular-atx-3-1-e-pcie-5-1-eficiencia-cybenetics-gold-baixo-ruido-preto-cp-9020297-br_1749471144_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-05T04:00-03:00"
-  },
-  {
-   "nome": "Fonte Husky Sledger 850W, 80 Plus Gold, Cybenetics Gold, PFC Ativo, Full Modular, Bivolt - HFN850PT",
-   "preco": 549.99,
-   "antes": 599.99,
-   "link": "https://www.awin1.com/pclick.php?p=40080751001&a=3165278&m=17729",
-   "imagem": "http://images5.kabum.com.br/produtos/fotos/603225/fonte-husky-sledger-850w-80-plus-gold-cybenetics-gold-pfc-ativo-full-modular-bivolt-hfn850pt_1783024099_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-05T04:00-03:00"
   }
  ]
 }
