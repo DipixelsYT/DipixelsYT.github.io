@@ -1,6 +1,96 @@
 {
- "atualizado": "2026-12-08T13:30-03:00",
+ "atualizado": "2026-12-08T20:30-03:00",
  "ofertas": [
+  {
+   "nome": "Processador Intel Core i7-14700, 2.1GHz (5.40 GHz Max Turbo), Cache 33MB, 20 Núcleos, 28 Threads, LGA 1700, Com Vídeo In",
+   "preco": 1899.99,
+   "antes": 2599.99,
+   "link": "https://www.awin1.com/pclick.php?p=45377075369&a=3165278&m=17729",
+   "imagem": "http://images9.kabum.com.br/produtos/fotos/904659/processador-intel-core-i7-14700-ate-5-40-ghz-cache-33mb-nucleos-20-threads-28-uhd-graphics-770-bx8071514700_1754308419_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T20:30-03:00"
+  },
+  {
+   "nome": "Monitor Gamer AOC Agon CS2 24.5\", Full HD, 310Hz, 0.3ms, Fast IPS, G-Sync, HDR 400, Altura Ajustável, CS Mode, Preto - C",
+   "preco": 1399.99,
+   "antes": 2000.0,
+   "link": "https://www.awin1.com/pclick.php?p=45799740212&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/909136/monitor-gamer-aoc-agon-cs2-24-5-fhd-310hz-0-3ms-fast-ips-g-sync-hdr-400-altura-ajustavel-cs-mode-preto-cs25g_1757017404_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T20:30-03:00"
+  },
+  {
+   "nome": "Gabinete Gamer HAYOM, Mini Tower, Lateral e Frontal em vidro, 4x FANs, Preto - GB1798",
+   "preco": 199.99,
+   "antes": 285.9,
+   "link": "https://www.awin1.com/pclick.php?p=46144696376&a=3165278&m=17729",
+   "imagem": "http://images2.kabum.com.br/produtos/fotos/683582/gabinete-gamer-hayom-mini-tower-lateral-e-frontal-em-vidro-preto-gb1798_1747233589_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T20:30-03:00"
+  },
+  {
+   "nome": "Gabinete Gamer HYTE X50, Mid Tower, ATX, Vidro Temperado, Snow White - CS-HYTE-X50G-WW",
+   "preco": 999.99,
+   "antes": 1499.99,
+   "link": "https://www.awin1.com/pclick.php?p=45689761629&a=3165278&m=17729",
+   "imagem": "http://images9.kabum.com.br/produtos/fotos/1004829/gabinete-hyte-x50-mid-tower-atx-vidro-temperado-snow-white-cs-hyte-x50g-ww_1787169191_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T20:30-03:00"
+  },
+  {
+   "nome": "Placa-Mãe ASUS Prime B760M-A, Intel LGA 1700, D4, mATX, DDR4, Preto - 90MB1D00-M0EAY0",
+   "preco": 799.99,
+   "antes": 1227.76,
+   "link": "https://www.awin1.com/pclick.php?p=46863323157&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/404816/placa-mae-asus-prime-b760m-a-intel-lga-1700-d4-ddr4-matx-90mb1d00-m0eay0_1673973188_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T20:30-03:00"
+  },
+  {
+   "nome": "Teclado Magnético Gamer Attack Shark X98 HE, Rapid Trigger, 98 Teclas, Star Black, Preto - AS-X98HE-SB",
+   "preco": 299.99,
+   "antes": 469.99,
+   "link": "https://www.awin1.com/pclick.php?p=46433359190&a=3165278&m=17729",
+   "imagem": "http://images5.kabum.com.br/produtos/fotos/904395/teclado-magnetico-gamer-attack-shark-x98-he-star-black_1771355458_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T20:30-03:00"
+  },
+  {
+   "nome": "Gabinete Gamer Cooler Master MasterFrame 360 Stage Mirror, Mid Tower, ATX, BTF (ATX), Lateral e Frontal em Vidro, Preto ",
+   "preco": 999.99,
+   "antes": 1799.99,
+   "link": "https://www.awin1.com/pclick.php?p=45989541947&a=3165278&m=17729",
+   "imagem": "http://images5.kabum.com.br/produtos/fotos/1002945/gabinete-gamer-cooler-master-masterframe-360-stage-mirror-mid-tower-atx-btf-atx-lateral-e-frontal-em-vidro-preto-mf360-khnn-s01_1792779040_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T20:30-03:00"
+  },
+  {
+   "nome": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5070 Ti INFINITY, 16GB, GDDR7 - GV-N507TAORUS IF-16GD",
+   "preco": 10999.99,
+   "antes": 19999.99,
+   "link": "https://www.awin1.com/pclick.php?p=46938301594&a=3165278&m=17729",
+   "imagem": "http://images1.kabum.com.br/produtos/fotos/1084471/placa-de-video-gigabyte-aorus-geforce-rtx-5070-ti-infinity-16gb-gddr7-gv-n507taorus-if-16gd_1795450590_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T20:30-03:00"
+  },
+  {
+   "nome": "Gabinete Gamer Geometric Future Model 2, Mid Tower, ATX, Lateral em Vidro Temperado, Cinza - GEO-M2-GG",
+   "preco": 899.99,
+   "antes": 1799.99,
+   "link": "https://www.awin1.com/pclick.php?p=42570717179&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/920640/gabinete-gamer-geometric-future-model-2-mid-tower-atx-lateral-em-vidro-temperado-cinza-geo-m2-gg_1757419391_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T20:30-03:00"
+  },
+  {
+   "nome": "Gabinete Gamer Geometric Future Model 8 Bohemia, Mini Tower, ITX, Lateral em Vidro, Branco - GEO-M8-BOH",
+   "preco": 399.99,
+   "antes": 862.99,
+   "link": "https://www.awin1.com/pclick.php?p=42570717188&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/920656/gabinete-gamer-geometric-future-model-8-bohemia-mini-tower-itx-lateral-em-vidro-branco-geo-m8-boh_1793190496_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T20:30-03:00"
+  },
   {
    "nome": "Tablet Lenovo Idea Tab Pro, 8GB RAM, 128GB, 13\" 3.5K 144Hz, Android 16, Wi-Fi, Caneta + Teclado - ZAHD0824BR",
    "preco": 3394.99,
@@ -126,96 +216,6 @@
    "imagem": "http://images3.kabum.com.br/produtos/fotos/992293/water-cooler-para-processador-tryx-stage-argb-360mm-com-tela-dupla-ips-4-branco-l-s360a-dm3m-g0w_1778844145_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-07T21:00-03:00"
-  },
-  {
-   "nome": "Air Cooler Gamer Husky Alisius 500, ARGB com Display, AMD/ INTEL, 120mm, 220W - HAC500PT",
-   "preco": 149.99,
-   "antes": 179.99,
-   "link": "https://www.awin1.com/pclick.php?p=43742371981&a=3165278&m=17729",
-   "imagem": "http://images5.kabum.com.br/produtos/fotos/909145/air-cooler-argb-com-display-husky-alisius-500-amd-intel-90mm-95w-hac500pt_1767371642_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T21:00-03:00"
-  },
-  {
-   "nome": "Monitor Gamer AOC Agon CS2 24.5\", Full HD, 310Hz, 0.3ms, Fast IPS, G-Sync, HDR 400, Altura Ajustável, CS Mode, Preto - C",
-   "preco": 1399.99,
-   "antes": 2000.0,
-   "link": "https://www.awin1.com/pclick.php?p=45799740212&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/909136/monitor-gamer-aoc-agon-cs2-24-5-fhd-310hz-0-3ms-fast-ips-g-sync-hdr-400-altura-ajustavel-cs-mode-preto-cs25g_1757017404_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T21:00-03:00"
-  },
-  {
-   "nome": "Headset Gamer Sem Fio JBL Quantum 950 Wireless, com Base Dock Station e Bateria Dupla, Preto - JBLQTUM950BLK",
-   "preco": 1399.99,
-   "antes": 2099.99,
-   "link": "https://www.awin1.com/pclick.php?p=43361736698&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/985056/headset-gamer-sem-fio-jbl-quantum-950-com-microfone-preto-jblqtum950blk_1764703233_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T21:00-03:00"
-  },
-  {
-   "nome": "Jogo Final Fantasy Tactics The Ivalice Chronicles, PS5 - SE000279PS5",
-   "preco": 185.9,
-   "antes": 278.91,
-   "link": "https://www.awin1.com/pclick.php?p=42232200107&a=3165278&m=17729",
-   "imagem": "http://images3.kabum.com.br/produtos/fotos/920393/jogo-final-fantasy-tatics-the-ivalice-chronicles-ps5-se000279ps5_1756304370_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T21:00-03:00"
-  },
-  {
-   "nome": "Monitor Gamer Gigabyte 25\", FHD, 200Hz, 1ms, IPS, VRR, FreeSync Premium, HDR 10, Alto-falante Embutido - GS25F2-SA",
-   "preco": 899.99,
-   "antes": 1599.99,
-   "link": "https://www.awin1.com/pclick.php?p=41438403595&a=3165278&m=17729",
-   "imagem": "http://images3.kabum.com.br/produtos/fotos/699153/monitor-gamer-gigabyte-25-fhd-200hz-1ms-ips-vrr-freesync-premium-hdr-10-alto-falante-embutido-gs25f2-sa_1790009604_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T21:00-03:00"
-  },
-  {
-   "nome": "Kit Gamer Razer Game on Mouse Deathadder Essential, 6400 DPI + Headset Kraken X Lite + Mouse Bungee V3 Chroma, Preto - R",
-   "preco": 399.99,
-   "antes": 819.99,
-   "link": "https://www.awin1.com/pclick.php?p=44086436810&a=3165278&m=17729",
-   "imagem": "http://images3.kabum.com.br/produtos/fotos/937153/kit-gamer-razer-game-on-mouse-deathadder-essential-6400-dpi-headset-kraken-x-lite-mouse-bungee-v3-chroma-preto-rz85-03850100-b3u1_1772223001_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T21:00-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Sem Fio Razer Viper V3 Pro White Edition, Sensor Focus Pro, 35000 DPI, Bateria 95h, Polling Rate 8000Hz, Bra",
-   "preco": 699.99,
-   "antes": 1459.99,
-   "link": "https://www.awin1.com/pclick.php?p=44032597478&a=3165278&m=17729",
-   "imagem": "http://images5.kabum.com.br/produtos/fotos/921185/mouse-gamer-sem-fio-razer-viper-v3-pro-35000-dpi-branco-rz01-05120200-r3u1_1786040348_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T21:00-03:00"
-  },
-  {
-   "nome": "Mouse Sem Fio Gamer Redragon Hana M694 RGB, 7200 DPI, Ambidestro, 1000Hz, USB Tipo-C, Preto - M694-RGB",
-   "preco": 89.99,
-   "antes": 199.99,
-   "link": "https://www.awin1.com/pclick.php?p=44215465379&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/874687/mouse-gamer-redragon-hana-m694-rgb-7200-dpi-ambidestro-1000hz-usb-tipo-c-preto-m694-rgb_1748957844_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T21:00-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Sem Fio Razer Viper V3 Pro, Sensor Focus Pro, 35000 DPI, Bateria 95h, Polling Rate 8000Hz, Preto - RZ01-0512",
-   "preco": 899.99,
-   "antes": 1599.99,
-   "link": "https://www.awin1.com/pclick.php?p=44410812421&a=3165278&m=17729",
-   "imagem": "http://images4.kabum.com.br/produtos/fotos/921184/mouse-gamer-sem-fio-razer-viper-v3-pro-sensor-focus-pro-35000-dpi-bateria-95h-polling-rate-8000hz-preto-rz01-05120100_1786042196_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T14:01-03:00"
-  },
-  {
-   "nome": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5070 Ti INFINITY, 16GB, GDDR7 - GV-N507TAORUS IF-16GD",
-   "preco": 10999.99,
-   "antes": 19999.99,
-   "link": "https://www.awin1.com/pclick.php?p=46938301594&a=3165278&m=17729",
-   "imagem": "http://images1.kabum.com.br/produtos/fotos/1084471/placa-de-video-gigabyte-aorus-geforce-rtx-5070-ti-infinity-16gb-gddr7-gv-n507taorus-if-16gd_1795450590_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T14:00-03:00"
   }
  ]
 }
