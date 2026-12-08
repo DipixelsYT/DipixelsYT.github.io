@@ -1,6 +1,33 @@
 {
- "atualizado": "2026-12-07T21:00-03:00",
+ "atualizado": "2026-12-08T03:30-03:00",
  "ofertas": [
+  {
+   "nome": "Processador Intel Core i5-12600K, 3.7GHz (4.9GHz Max Turbo), Cache 20MB, 10 Núcleos, 16 Threads, LGA 1700, Com Vídeo Int",
+   "preco": 1099.99,
+   "antes": 1249.99,
+   "link": "https://www.awin1.com/pclick.php?p=46588232220&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/241046/processador-intel-core-i5-12600k-cache-16mb-3-7ghz-4-9ghz-max-turbo-lga-1700-bx8071512600k_1634828164_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T03:30-03:00"
+  },
+  {
+   "nome": "Mouse Gamer Sem Fio Razer Viper V4 Pro, 50000 DPI, Ultra-Leve, Polling 8K, Preto - RZ01-05630100",
+   "preco": 1399.99,
+   "antes": 1999.99,
+   "link": "https://www.awin1.com/pclick.php?p=46418473862&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/998458/mouse-gamer-sem-fio-razer-viper-v4-pro-50000-dpi-ultra-leve-polling-8k-preto-rz01-05630100_1785510550_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T03:30-03:00"
+  },
+  {
+   "nome": "Mouse Gamer Sem Fio Attack Shark X8SE, 25000 DPI, Switch Huano, Tri-Mode Wireless Bluetooth USB-C, Berry Red - X8SE",
+   "preco": 119.99,
+   "antes": 299.99,
+   "link": "https://www.awin1.com/pclick.php?p=45182444193&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/998716/mouse-gamer-sem-fio-attack-shark-x8-se-berry-red_1781012095_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-08T03:30-03:00"
+  },
   {
    "nome": "Water Cooler para Processador TRYX Stage, ARGB, 360mm, com Tela Dupla IPS 4\", Branco - L-S360A-DM3M-G0W",
    "preco": 957.99,
@@ -155,15 +182,6 @@
    "quando": "2026-12-07T14:00-03:00"
   },
   {
-   "nome": "Mouse Gamer Sem Fio Attack Shark X8SE, 25000 DPI, Switch Huano, Tri-Mode Wireless Bluetooth USB-C, Berry Red - X8SE",
-   "preco": 119.99,
-   "antes": 299.99,
-   "link": "https://www.awin1.com/pclick.php?p=45182444193&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/998716/mouse-gamer-sem-fio-attack-shark-x8-se-berry-red_1781012095_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-07T14:00-03:00"
-  },
-  {
    "nome": "Mouse Gamer sem Fio Razer Viper V3 Pro, Wireless, Ergonômico para Esports, Preto - RZ0105120100",
    "preco": 799.99,
    "antes": 2599.99,
@@ -196,24 +214,6 @@
    "antes": 599.99,
    "link": "https://www.awin1.com/pclick.php?p=40080751001&a=3165278&m=17729",
    "imagem": "http://images5.kabum.com.br/produtos/fotos/603225/fonte-husky-sledger-850w-80-plus-gold-cybenetics-gold-pfc-ativo-full-modular-bivolt-hfn850pt_1783024099_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-05T04:00-03:00"
-  },
-  {
-   "nome": "Fonte Gamer Redragon Charge, 650W, ATX, 80 Plus Bronze, Preto - FRC-650",
-   "preco": 299.99,
-   "antes": 329.99,
-   "link": "https://www.awin1.com/pclick.php?p=43709992632&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/994076/fonte-gamer-redragon-charge-650w-atx-80-plus-bronze-preto-frc-650_1768228804_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-05T04:00-03:00"
-  },
-  {
-   "nome": "Fonte Gigabyte P650G PG5, 650W, 80 PLUS Gold, PFC Ativo, Preto - 28200-P65G5-1CBRR",
-   "preco": 289.99,
-   "antes": 319.99,
-   "link": "https://www.awin1.com/pclick.php?p=43596906677&a=3165278&m=17729",
-   "imagem": "http://images0.kabum.com.br/produtos/fotos/907600/fonte-gigabyte-p650g-pg5-650w-80-plus-gold-pfc-ativo-preto-28200-p65g5-1cbrr_1767367149_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-05T04:00-03:00"
   }
