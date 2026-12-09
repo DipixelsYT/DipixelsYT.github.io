@@ -1,6 +1,96 @@
 {
- "atualizado": "2026-12-09T03:00-03:00",
+ "atualizado": "2026-12-09T12:30-03:00",
  "ofertas": [
+  {
+   "nome": "Processador Intel Core i9-14900K, 3.2GHz (6GHz Max Turbo), Cache 36MB, 24 Núcleos, 32 Threads, LGA 1700, Com Vídeo Integ",
+   "preco": 2899.99,
+   "antes": 3699.99,
+   "link": "https://www.awin1.com/pclick.php?p=36941587660&a=3165278&m=17729",
+   "imagem": "http://images3.kabum.com.br/produtos/fotos/497573/processador-intel-core-i9-14900k-bx8071514900k_1697721913_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-09T12:30-03:00"
+  },
+  {
+   "nome": "Processador AMD Ryzen 5 5600XT, 3.7GHz (4.7GHz Max Turbo), Cache 32MB, 6 Núcleos, 12 Threads, AM4, Sem Vídeo Integrado -",
+   "preco": 999.99,
+   "antes": 1299.99,
+   "link": "https://www.awin1.com/pclick.php?p=43079981671&a=3165278&m=17729",
+   "imagem": "http://images2.kabum.com.br/produtos/fotos/937012/processador-amd-ryzen-5-5600xt-3-7ghz-4-7ghz-max-turbo-cache-32mb-6-nuleos-100-100001585box_1759847098_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-09T12:30-03:00"
+  },
+  {
+   "nome": "Processador Intel Core i5-14600KF, 3.5GHz (5.3 GHz Max Turbo), Cache 24MB, 14 Núcleos, 20 Threads, LGA 1700, Sem Vídeo I",
+   "preco": 1199.99,
+   "antes": 1599.99,
+   "link": "https://www.awin1.com/pclick.php?p=45954662454&a=3165278&m=17729",
+   "imagem": "http://images9.kabum.com.br/produtos/fotos/497579/processador-intel-core-i5-14600kf-bx8071514600kf_1697723502_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-09T12:30-03:00"
+  },
+  {
+   "nome": "Placa-Mãe MSI B550 Gaming WiFi6E, AMD AM4, ATX, DDR4, Wi-Fi 6E, Bluetooth 5.3, Preto e Prata - B550 GAMING WIFI6E",
+   "preco": 849.99,
+   "antes": 1199.99,
+   "link": "https://www.awin1.com/pclick.php?p=46102593005&a=3165278&m=17729",
+   "imagem": "http://images2.kabum.com.br/produtos/fotos/1047422/placa-mae-msi-b550-gaming-wifi6e-amd-am4-micro-atx-ddr4-wi-fi-6e-bluetooth-5-2-preto-e-prata-b550-gaming-wifi6e_1790079043_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-09T12:30-03:00"
+  },
+  {
+   "nome": "Processador Intel Core i7-14700F, 2.1GHz (5.40 GHz Max Turbo), Cache 33MB, 20 Núcleos, 28 Threads, LGA 1700, Sem Vídeo I",
+   "preco": 1899.99,
+   "antes": 2999.99,
+   "link": "https://www.awin1.com/pclick.php?p=42331991736&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/904660/processador-intel-core-i7-14700f-ate-5-40-ghz-cache-33mb-nucleos-20-threads-28-bx8071514700f_1754573038_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-09T12:30-03:00"
+  },
+  {
+   "nome": "Air Cooler MACH1 BOREAL, Digital, ARGB, AMD e Intel, 120mm, Preto - B40-DIG-ARGB V2",
+   "preco": 104.99,
+   "antes": 179.99,
+   "link": "https://www.awin1.com/pclick.php?p=44745526994&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/912558/air-cooler-mach1-boreal-digital-argb-amd-e-intel-120mm-preto-b40-dig-argb-v2_1777310303_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-09T12:30-03:00"
+  },
+  {
+   "nome": "Air Cooler MACH1 ARTIC, Digital, ARGB, AMD e Intel, 120mm, Preto - B60-DIG-ARGB V2",
+   "preco": 169.99,
+   "antes": 299.99,
+   "link": "https://www.awin1.com/pclick.php?p=44751051209&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/912548/air-cooler-mach1-artic-digital-argb-amd-e-intel-120mm-preto-b60-dig-argb-v2_1777291508_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-09T12:30-03:00"
+  },
+  {
+   "nome": "Headset Gamer Razer BlackShark V2 X, Drivers 50mm, Microfone Cardioide, Surround 7.1, 3.5 mm, Branco - RZ04-03240700",
+   "preco": 279.99,
+   "antes": 499.99,
+   "link": "https://www.awin1.com/pclick.php?p=44547809707&a=3165278&m=17729",
+   "imagem": "http://images1.kabum.com.br/produtos/fotos/476971/headset-gamer-razer-blackshark-v2-x-drivers-50mm-microfone-cardioide-surround-7-1-3-5-mm-branco-rz04-03240700-r3u1_1785264614_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-09T12:30-03:00"
+  },
+  {
+   "nome": "Headset Gamer Logitech G335, 3.5mm para PC/PlayStation/Xbox/Switch/Mobile, Driver 40mm, Arco Ajustável, Branco - 981-001",
+   "preco": 379.99,
+   "antes": 699.99,
+   "link": "https://www.awin1.com/pclick.php?p=44743960439&a=3165278&m=17729",
+   "imagem": "http://images7.kabum.com.br/produtos/fotos/181877/headset-gamer-logitech-g335-3-5mm-para-pc-playstation-xbox-switch-mobile-driver-40mm-arco-ajustavel-branco-981-001017_1781183794_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-09T12:30-03:00"
+  },
+  {
+   "nome": "Mouse Gamer Sem Fio Redragon Invader Pro, RGB, 10000 DPI, 8 Botões, Wireless, Preto - M719RGB-PRO",
+   "preco": 99.99,
+   "antes": 199.99,
+   "link": "https://www.awin1.com/pclick.php?p=40908991181&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-9-botoes-wireless-e-bluetooth-preto-m719rgb-pro_1723134442_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-09T12:30-03:00"
+  },
   {
    "nome": "Placa de Vídeo Gigabyte RTX 5060 Ti WINDFORCE MAX OC NVIDIA GeForce , 16GB, GDDR7 - GV-N506TWF2MAX OC-16GD",
    "preco": 5799.99,
@@ -126,96 +216,6 @@
    "imagem": "http://images9.kabum.com.br/produtos/fotos/1004829/gabinete-hyte-x50-mid-tower-atx-vidro-temperado-snow-white-cs-hyte-x50g-ww_1787169191_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-08T20:30-03:00"
-  },
-  {
-   "nome": "Placa-Mãe ASUS Prime B760M-A, Intel LGA 1700, D4, mATX, DDR4, Preto - 90MB1D00-M0EAY0",
-   "preco": 799.99,
-   "antes": 1227.76,
-   "link": "https://www.awin1.com/pclick.php?p=46863323157&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/404816/placa-mae-asus-prime-b760m-a-intel-lga-1700-d4-ddr4-matx-90mb1d00-m0eay0_1673973188_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-08T20:30-03:00"
-  },
-  {
-   "nome": "Teclado Magnético Gamer Attack Shark X98 HE, Rapid Trigger, 98 Teclas, Star Black, Preto - AS-X98HE-SB",
-   "preco": 299.99,
-   "antes": 469.99,
-   "link": "https://www.awin1.com/pclick.php?p=46433359190&a=3165278&m=17729",
-   "imagem": "http://images5.kabum.com.br/produtos/fotos/904395/teclado-magnetico-gamer-attack-shark-x98-he-star-black_1771355458_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-08T20:30-03:00"
-  },
-  {
-   "nome": "Gabinete Gamer Cooler Master MasterFrame 360 Stage Mirror, Mid Tower, ATX, BTF (ATX), Lateral e Frontal em Vidro, Preto ",
-   "preco": 999.99,
-   "antes": 1799.99,
-   "link": "https://www.awin1.com/pclick.php?p=45989541947&a=3165278&m=17729",
-   "imagem": "http://images5.kabum.com.br/produtos/fotos/1002945/gabinete-gamer-cooler-master-masterframe-360-stage-mirror-mid-tower-atx-btf-atx-lateral-e-frontal-em-vidro-preto-mf360-khnn-s01_1792779040_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-08T20:30-03:00"
-  },
-  {
-   "nome": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5070 Ti INFINITY, 16GB, GDDR7 - GV-N507TAORUS IF-16GD",
-   "preco": 10999.99,
-   "antes": 19999.99,
-   "link": "https://www.awin1.com/pclick.php?p=46938301594&a=3165278&m=17729",
-   "imagem": "http://images1.kabum.com.br/produtos/fotos/1084471/placa-de-video-gigabyte-aorus-geforce-rtx-5070-ti-infinity-16gb-gddr7-gv-n507taorus-if-16gd_1795450590_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-08T20:30-03:00"
-  },
-  {
-   "nome": "Gabinete Gamer Geometric Future Model 2, Mid Tower, ATX, Lateral em Vidro Temperado, Cinza - GEO-M2-GG",
-   "preco": 899.99,
-   "antes": 1799.99,
-   "link": "https://www.awin1.com/pclick.php?p=42570717179&a=3165278&m=17729",
-   "imagem": "http://images0.kabum.com.br/produtos/fotos/920640/gabinete-gamer-geometric-future-model-2-mid-tower-atx-lateral-em-vidro-temperado-cinza-geo-m2-gg_1757419391_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-08T20:30-03:00"
-  },
-  {
-   "nome": "Gabinete Gamer Geometric Future Model 8 Bohemia, Mini Tower, ITX, Lateral em Vidro, Branco - GEO-M8-BOH",
-   "preco": 399.99,
-   "antes": 862.99,
-   "link": "https://www.awin1.com/pclick.php?p=42570717188&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/920656/gabinete-gamer-geometric-future-model-8-bohemia-mini-tower-itx-lateral-em-vidro-branco-geo-m8-boh_1793190496_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-08T20:30-03:00"
-  },
-  {
-   "nome": "Tablet Lenovo Idea Tab Pro, 8GB RAM, 128GB, 13\" 3.5K 144Hz, Android 16, Wi-Fi, Caneta + Teclado - ZAHD0824BR",
-   "preco": 3394.99,
-   "antes": 4999.0,
-   "link": "https://www.awin1.com/pclick.php?p=46344109295&a=3165278&m=17729",
-   "imagem": "http://images8.kabum.com.br/produtos/fotos/1075018/tablet-lenovo-idea-tab-pro-8gb-ram-128gb-13-3-5k-144hz-android-16-wi-fi-caneta-teclado-zahd0824br_1793821180_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-08T13:30-03:00"
-  },
-  {
-   "nome": "Air Cooler MACH1 STORM DIGITAL, AMD e Intel, 120mm, Branco - B40 DIG WH V2",
-   "preco": 126.99,
-   "antes": 189.99,
-   "link": "https://www.awin1.com/pclick.php?p=44735595139&a=3165278&m=17729",
-   "imagem": "http://images3.kabum.com.br/produtos/fotos/912553/air-cooler-mach1-storm-digital-amd-e-intel-120mm-branco-b40-dig-wh-v2_1777307271_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-08T13:30-03:00"
-  },
-  {
-   "nome": "Headset Gamer Sem Fio Logitech G733 7.1 Dolby Surround RGB LIGHTSYNC, Blue VOICE para PC e PlayStation, Preto - 981-0008",
-   "preco": 799.99,
-   "antes": 1199.99,
-   "link": "https://www.awin1.com/pclick.php?p=44700475580&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/120487/headset-gamer-sem-fio-logitech-g733-rgb-lightsync-7-1-dolby-surround-com-blue-voice-preto-981-000863_1612874214_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-08T13:30-03:00"
-  },
-  {
-   "nome": "Teclado Magnético Gamer Attack Shark X82 HE, 75%, Rapid Trigger, 8000Hz, 0.01mm, Contour Line, Preto e Cinza - AS-X82HE-",
-   "preco": 279.99,
-   "antes": 429.99,
-   "link": "https://www.awin1.com/pclick.php?p=45908074862&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/904397/teclado-magnetico-gamer-attack-shark-x82-he-75-rapid-trigger-8000hz-0-01mm-contour-line-preto-e-cinza-as-x82he-cl_1772799602_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-08T13:30-03:00"
   }
  ]
 }
