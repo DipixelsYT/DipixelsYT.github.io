@@ -1,6 +1,24 @@
 {
- "atualizado": "2026-12-12T15:30-03:00",
+ "atualizado": "2026-12-12T18:30-03:00",
  "ofertas": [
+  {
+   "nome": "Headset Sem Fio Gamer Sony Pulse Elite, Bluetooth, PS5, Midnight Black - CFI-ZWH2L",
+   "preco": 836.07,
+   "antes": 929.07,
+   "link": "https://www.awin1.com/pclick.php?p=40357080833&a=3165278&m=17729",
+   "imagem": "http://images3.kabum.com.br/produtos/fotos/697723/headset-sem-fio-gamer-sony-pulse-elite-bluetooth-ps5-midnight-black-cfi-zwh2l_1736943025_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-12T18:30-03:00"
+  },
+  {
+   "nome": "Headset sem fio Gamer Sony Pulse Elite, Bluetooth, PS5, Branco - CFI-ZWH2L",
+   "preco": 836.07,
+   "antes": 929.07,
+   "link": "https://www.awin1.com/pclick.php?p=37452804519&a=3165278&m=17729",
+   "imagem": "http://images9.kabum.com.br/produtos/fotos/536999/headset-sem-fio-gamer-sony-pulse-elite-bluetooth-ps5-branco-cfi-zdd1ax_1710866295_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-12T18:30-03:00"
+  },
   {
    "nome": "Monitor Gamer MSI MAG 272PF X24, 27\", Full HD, 240Hz, Rapid IPS, 0.5ms, FreeSync Premium, Ajuste de Altura, Speakers, Pr",
    "preco": 1099.99,
@@ -198,24 +216,6 @@
    "imagem": "http://images4.kabum.com.br/produtos/fotos/480534/memoria-kingston-fury-beast-rgb-64gb-4x16gb-3200mhz-ddr4-cl16-preto-kf432c16bb2ak4-64_1698351278_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-11T13:01-03:00"
-  },
-  {
-   "nome": "Placa de Vídeo ASUS RTX 5070 ATS OC V2 NVIDIA, Sem RGB, 12GB GDDR7 - 90YV0M1E-M0NA00",
-   "preco": 7199.99,
-   "antes": 8999.99,
-   "link": "https://www.awin1.com/pclick.php?p=45715290001&a=3165278&m=17729",
-   "imagem": "http://images2.kabum.com.br/produtos/fotos/1052412/placa-de-video-asus-rtx-5070-ats-oc-v2-nvidia-sem-rgb-12gb-gddr7-90yv0m1e-m0na00_1787331713_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-11T13:00-03:00"
-  },
-  {
-   "nome": "SSD Rise Mode Gamer Line, 480GB, 2.5\", SATA III, Leitura: 530 MB/s, Gravação: 520 MB/s, Preto - RM-SSD-480",
-   "preco": 439.99,
-   "antes": 549.99,
-   "link": "https://www.awin1.com/pclick.php?p=43781207768&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/105106/ssd-rise-mode-gamer-line-480gb-sata-iii-leitura-530mb-s-gravacao-520mb-s-preto-rm-ssd-480_1744634673_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-11T13:00-03:00"
   }
  ]
 }
