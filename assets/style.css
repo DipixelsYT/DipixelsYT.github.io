@@ -32,6 +32,9 @@ section.block h2{font-size:clamp(26px,4.5vw,36px);margin:0 0 20px}
 .capa{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:16px;border:1px solid #22304D;margin:8px 0 22px}
 @media (prefers-reduced-motion:reduce){.card,.card:hover{transition:none;transform:none}}
 .card:hover{border-color:#3B9EFF;color:inherit}
+.selo{align-self:flex-start;font-size:12px;font-weight:700;color:#0A0F1C;background:#F5B82E;border-radius:999px;padding:3px 10px}
+.selo.cinza{background:#22304D;color:#C9D4E8}
+.post .selo{display:inline-block;margin-right:10px;vertical-align:middle}
 .tag{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#F5B82E}
 .card h3{margin:0;font-size:21px}
 .card p{margin:0;color:#9AA8C2;font-size:15px}
