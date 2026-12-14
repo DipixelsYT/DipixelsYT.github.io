@@ -1,6 +1,96 @@
 {
- "atualizado": "2026-12-14T14:00-03:00",
+ "atualizado": "2026-12-14T20:01-03:00",
  "ofertas": [
+  {
+   "nome": "Placa-Mãe Husky Nexus B550, M.2 NVMe, DDR4 3200MHz, Ryzen 5000/3000, Micro-ATX, HDMI/DP, 64GB Dual Channel - HPM550",
+   "preco": 489.99,
+   "antes": 729.99,
+   "link": "https://www.awin1.com/pclick.php?p=43750195026&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/692460/placa-mae-husky-nexus-b550-m-2-nvme-ddr4-3200mhz-ryzen-5000-3000-micro-atx-hdmi-dp-64gb-dual-channel-hpm550_1761575381_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-14T20:01-03:00"
+  },
+  {
+   "nome": "Placa-Mãe MSI X870 GAMING PLUS WIFI, AMD, AM5, ATX, DDR5, Wi-Fi - X870GAMINGPLUSWIFI",
+   "preco": 1999.99,
+   "antes": 2999.99,
+   "link": "https://www.awin1.com/pclick.php?p=43828748921&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/941250/placa-mae-msi-x870-gaming-plus-wifi-amd-am5-atx-ddr5-wi-fi-x870gamingpluswifi_1765807998_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-14T20:01-03:00"
+  },
+  {
+   "nome": "Placa Mãe ASUS PRIME B840-PLUS WIFI, AMD AM5 , ATX, DDR5, Wi-fi 6e, Preto - PRIME B840-PLUS WIFI",
+   "preco": 1196.99,
+   "antes": 1799.99,
+   "link": "https://www.awin1.com/pclick.php?p=43528123763&a=3165278&m=17729",
+   "imagem": "http://images4.kabum.com.br/produtos/fotos/725584/placa-mae-asus-prime-b840m-plus-wifi-amd-am5-atx-ddr5-wi-fi-6e-preto-prime-b840-plus-wifi_1751895141_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-14T20:01-03:00"
+  },
+  {
+   "nome": "Placa Mãe ASUS PRIME B850-PLUS, Chipset B850, AMD AM5, ATX, 4 Slots DDR5, 3 Slots M.2, PCIe 5.0 - 90MB1LC0-M0EAY0",
+   "preco": 1399.99,
+   "antes": 2106.99,
+   "link": "https://www.awin1.com/pclick.php?p=43722440038&a=3165278&m=17729",
+   "imagem": "http://images9.kabum.com.br/produtos/fotos/909149/placa-mae-asus-prime-b850-plus-chipset-b850-amd-am5-atx-4-slots-ddr5-3-slots-m-2-pcie-5-0-90mb1lc0-m0eay0_1754331718_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-14T20:01-03:00"
+  },
+  {
+   "nome": "Kit Gamer Redragon RGB, Headset Lamia 2 Surround 7.1 + Teclado Kumara Switch Outemu Blue + Mouse Cobra M711 12400 DPI, P",
+   "preco": 369.99,
+   "antes": 595.9,
+   "link": "https://www.awin1.com/pclick.php?p=40187573436&a=3165278&m=17729",
+   "imagem": "http://images4.kabum.com.br/produtos/fotos/305084/kit-gamer-redragon-rgb-headset-surround-7-1-teclado-compacto-mouse-12400-dpi-preto-s125_1642794695_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-14T20:01-03:00"
+  },
+  {
+   "nome": "Monitor Gamer ASUS ROG Strix 27\", QHD, 180Hz, 1ms, Fast IPS, VRR, G-Sync, FreeSync, HDR 400, USB-C, Altura Ajustável - X",
+   "preco": 1199.99,
+   "antes": 2099.99,
+   "link": "https://www.awin1.com/pclick.php?p=41527481053&a=3165278&m=17729",
+   "imagem": "http://images4.kabum.com.br/produtos/fotos/626864/monitor-gamer-asus-rog-strix-xg27acs-27-ips-qhd-180hz-1ms-displayport-hdmi-e-usb-c-g-sync-freesync-hdr-preto-90lm09q0-b011x1_1741381526_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-14T20:01-03:00"
+  },
+  {
+   "nome": "Monitor Gamer Gigabyte 27\", Full HD, 180Hz, 1ms, IPS, FreeSync, HDR Ready, Preto - GS27FA-SA",
+   "preco": 899.99,
+   "antes": 1599.99,
+   "link": "https://www.awin1.com/pclick.php?p=40495723082&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/636510/monitor-gamer-gigabyte-27-full-hd-180hz-1ms-ips-freesync-hdr-ready-preto-gs27fa-sa_1790011635_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-14T20:01-03:00"
+  },
+  {
+   "nome": "Mouse Gamer sem Fio Attack Shark X3 Tri-Mode, 26.000 DPI, Sensor Óptico PAW3395, 6 Botões Programáveis - Preto",
+   "preco": 199.99,
+   "antes": 359.99,
+   "link": "https://www.awin1.com/pclick.php?p=43654384306&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/904358/mouse-gamer-sem-fio-attack-shark-x3-black_1767972228_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-14T20:01-03:00"
+  },
+  {
+   "nome": "Gabinete Gamer Cooler Master MasterFrame 500 Mesh ARGB, Mid Tower, ATX, 2x Vent 200mm ARGB, 1x FAN ARGB, Preto - MF500M-",
+   "preco": 799.99,
+   "antes": 1449.99,
+   "link": "https://www.awin1.com/pclick.php?p=45989541944&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/1002940/gabinete-gamer-cooler-master-masterframe-500-mesh-argb-mid-tower-atx-2x-vent-200mm-argb-1x-fan-argb-preto-mf500m-khnn-s01_1789037979_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-14T20:01-03:00"
+  },
+  {
+   "nome": "Placa-Mãe MSI PRO A620M-B EVO, AMD AM5, mATX, DDR5 - PROA620AMBEVO",
+   "preco": 499.99,
+   "antes": 999.99,
+   "link": "https://www.awin1.com/pclick.php?p=44176528289&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/992998/placa-mae-msi-pro-a620m-b-evo-amd-am5-matx-ddr5-proa620ambevo_1773080147_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-14T20:01-03:00"
+  },
   {
    "nome": "Headset Gamer Razer BlackShark V2 X, Drivers 50mm, Microfone Cardioide, Surround 7.1, 3.5 mm, Branco - RZ04-03240700",
    "preco": 279.99,
@@ -126,96 +216,6 @@
    "imagem": "http://images8.kabum.com.br/produtos/fotos/885198/water-cooler-tryx-panorama-360mm-com-tela-amoled-amd-e-intel-branco-l-p360l-am3m-g0w_1764073585_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-13T04:30-03:00"
-  },
-  {
-   "nome": "Water Cooler MACH1 CHILL, ARGB, 360mm, AMD e Intel, Preto - IEV360BK",
-   "preco": 599.99,
-   "antes": 769.99,
-   "link": "https://www.awin1.com/pclick.php?p=44751051204&a=3165278&m=17729",
-   "imagem": "http://images2.kabum.com.br/produtos/fotos/912532/water-cooler-mach1-chill-argb-360mm-amd-e-intel-preto-iev360bk_1778587647_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-13T04:30-03:00"
-  },
-  {
-   "nome": "Water Cooler Gigabyte Aorus 360, RGB, 360mm, AMD/Intel, com Display LCD, Preto - GP-AORUS WATERFORCE X II 360",
-   "preco": 1149.99,
-   "antes": 1600.99,
-   "link": "https://www.awin1.com/pclick.php?p=42216291438&a=3165278&m=17729",
-   "imagem": "http://images1.kabum.com.br/produtos/fotos/508351/water-cooler-gigabyte-aorus-360-rgb-360mm-intel-amd-com-display-lcd-preto-gp-aorus-waterforce-x-ii-360_1713185184_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-13T04:30-03:00"
-  },
-  {
-   "nome": "Headset Gamer Corsair HS55 USB/P2, Surround 7.1, Drivers 50mm, Branco - CA-9011266-NA",
-   "preco": 319.99,
-   "antes": 449.99,
-   "link": "https://www.awin1.com/pclick.php?p=40864285947&a=3165278&m=17729",
-   "imagem": "http://images9.kabum.com.br/produtos/fotos/355909/headset-gamer-corsair-hs55-usb-p2-surround-7-1-drivers-50mm-branco-ca-9011266-na_1661450772_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-13T04:30-03:00"
-  },
-  {
-   "nome": "Air Cooler Gamer Husky Alisius 200, ARGB, AMD/ INTEL, 120mm, 220W - HAC200PT",
-   "preco": 102.99,
-   "antes": 149.99,
-   "link": "https://www.awin1.com/pclick.php?p=43742371979&a=3165278&m=17729",
-   "imagem": "http://images3.kabum.com.br/produtos/fotos/909143/air-cooler-argb-husky-alisius-200-amd-intel-120mm-220w-hac200pt_1768919829_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-13T04:30-03:00"
-  },
-  {
-   "nome": "Air Cooler MACH1 ARTIC, Digital, ARGB, AMD e Intel, 120mm, Preto - B60-DIG-BK-ARGB",
-   "preco": 179.99,
-   "antes": 284.99,
-   "link": "https://www.awin1.com/pclick.php?p=44751051210&a=3165278&m=17729",
-   "imagem": "http://images9.kabum.com.br/produtos/fotos/912549/air-cooler-mach1-artic-digital-argb-amd-e-intel-120mm-preto-b60-dig-bk-argb_1777294559_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-13T04:30-03:00"
-  },
-  {
-   "nome": "Water Cooler NZXT Kraken 240 RGB, 240mm, AMD/Intel, Branco - RL-KR240-W1",
-   "preco": 569.99,
-   "antes": 1109.9,
-   "link": "https://www.awin1.com/pclick.php?p=37335180724&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/415797/water-cooler-nzxt-kraken-240-rgb-240mm1-54in-display-rgb-controller-e-rgb-fans-branco-rl-kr240-w1_1685723095_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-13T04:30-03:00"
-  },
-  {
-   "nome": "Headset Sem Fio Gamer Sony Pulse Elite, Bluetooth, PS5, Midnight Black - CFI-ZWH2L",
-   "preco": 836.07,
-   "antes": 929.07,
-   "link": "https://www.awin1.com/pclick.php?p=40357080833&a=3165278&m=17729",
-   "imagem": "http://images3.kabum.com.br/produtos/fotos/697723/headset-sem-fio-gamer-sony-pulse-elite-bluetooth-ps5-midnight-black-cfi-zwh2l_1736943025_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-12T18:30-03:00"
-  },
-  {
-   "nome": "Headset sem fio Gamer Sony Pulse Elite, Bluetooth, PS5, Branco - CFI-ZWH2L",
-   "preco": 836.07,
-   "antes": 929.07,
-   "link": "https://www.awin1.com/pclick.php?p=37452804519&a=3165278&m=17729",
-   "imagem": "http://images9.kabum.com.br/produtos/fotos/536999/headset-sem-fio-gamer-sony-pulse-elite-bluetooth-ps5-branco-cfi-zdd1ax_1710866295_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-12T18:30-03:00"
-  },
-  {
-   "nome": "Monitor Gamer MSI MAG 272PF X24, 27\", Full HD, 240Hz, Rapid IPS, 0.5ms, FreeSync Premium, Ajuste de Altura, Speakers, Pr",
-   "preco": 1099.99,
-   "antes": 1299.99,
-   "link": "https://www.awin1.com/pclick.php?p=46406931933&a=3165278&m=17729",
-   "imagem": "http://images1.kabum.com.br/produtos/fotos/1049931/monitor-gamer-msi-mag-272pf-x24-27-full-hd-240hz-rapid-ips-0-5ms-freesync-premium-ajuste-de-altura-speakers-preto-272pf-x24_1792675760_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-12T15:30-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Sem Fio Logitech G PRO X3 SUPERSTRIKE LIGHTSPEED, 59 g, Taxa de Atualização até 8 kHz, Botões Programáveis, ",
-   "preco": 1299.99,
-   "antes": 1699.99,
-   "link": "https://www.awin1.com/pclick.php?p=47113708669&a=3165278&m=17729",
-   "imagem": "http://images1.kabum.com.br/produtos/fotos/1077201/mouse-gamer-sem-fio-logitech-g-pro-x3-superstrike-lightspeed-59-g-taxa-de-atualizacao-ate-8-khz-botoes-programaveis-magenta-910-007869_1793108075_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-12T02:30-03:00"
   }
  ]
 }
