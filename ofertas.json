@@ -1,6 +1,51 @@
 {
- "atualizado": "2026-12-14T20:01-03:00",
+ "atualizado": "2026-12-15T03:00-03:00",
  "ofertas": [
+  {
+   "nome": "Mouse Gamer Redragon Storm RGB, 12400DPI, 7 Botões, Preto - M808-RGB",
+   "preco": 99.99,
+   "antes": 145.9,
+   "link": "https://www.awin1.com/pclick.php?p=41688026531&a=3165278&m=17729",
+   "imagem": "http://images5.kabum.com.br/produtos/fotos/135525/mouse-gamer-redragon-storm-rgb-12400dpi-7-botoes-preto-m808-rgb_1610042877_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-15T03:00-03:00"
+  },
+  {
+   "nome": "Headset Gamer Sem Fio JBL Quantum 950 Wireless, com Base Dock Station e Bateria Dupla, Preto - JBLQTUM950BLK",
+   "preco": 1399.99,
+   "antes": 2099.99,
+   "link": "https://www.awin1.com/pclick.php?p=43361736698&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/985056/headset-gamer-sem-fio-jbl-quantum-950-com-microfone-preto-jblqtum950blk_1764703233_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-15T03:00-03:00"
+  },
+  {
+   "nome": "Headset Gamer 7.1 Fortrek Wise, USB 2.0, Preto - 84983",
+   "preco": 129.99,
+   "antes": 199.99,
+   "link": "https://www.awin1.com/pclick.php?p=45823819030&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/882870/headset-gamer-7-1-fortrek-wise-usb-2-0-preto-84983_1752258990_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-15T03:00-03:00"
+  },
+  {
+   "nome": "Headset Gamer Sem Fio Havit Fuxi H3 Wireless, Bluetooth e 2.4GHz, Baixa Latência, Cinza - Fuxi-H3 Gray",
+   "preco": 199.99,
+   "antes": 307.99,
+   "link": "https://www.awin1.com/pclick.php?p=37114642414&a=3165278&m=17729",
+   "imagem": "http://images5.kabum.com.br/produtos/fotos/519935/headset-gamer-sem-fio-havit-fuxi-h3-7-1-surround-driver-40mm-bluetooth-e-usb-cinza-fuxi-h3-gray_1706887737_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-15T03:00-03:00"
+  },
+  {
+   "nome": "Headset Gamer Havit H2002D, Drivers 53mm, P3, XBOX ONE e PS4, Rosa - HV-H2002P",
+   "preco": 169.99,
+   "antes": 399.99,
+   "link": "https://www.awin1.com/pclick.php?p=45057507964&a=3165278&m=17729",
+   "imagem": "http://images7.kabum.com.br/produtos/fotos/405787/headset-gamer-havit-h2002d-drivers-53mm-p3-xbox-one-e-ps4-rosa-hv-h2002p_1775654577_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-15T03:00-03:00"
+  },
   {
    "nome": "Placa-Mãe Husky Nexus B550, M.2 NVMe, DDR4 3200MHz, Ryzen 5000/3000, Micro-ATX, HDMI/DP, 64GB Dual Channel - HPM550",
    "preco": 489.99,
@@ -164,15 +209,6 @@
    "quando": "2026-12-14T14:00-03:00"
   },
   {
-   "nome": "Headset Gamer Havit H2002D, Drivers 53mm, P3, XBOX ONE e PS4, Rosa - HV-H2002P",
-   "preco": 169.99,
-   "antes": 399.99,
-   "link": "https://www.awin1.com/pclick.php?p=45057507964&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/405787/headset-gamer-havit-h2002d-drivers-53mm-p3-xbox-one-e-ps4-rosa-hv-h2002p_1775654577_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-14T14:00-03:00"
-  },
-  {
    "nome": "Mouse Gamer Sem Fio AJAZZ AJ139 V2, 12.000 DPI, Base de Carregamento RGB, 3 Modos, Preto - AJAZZ-MOUSE-AJ139-V2-MC-BK",
    "preco": 119.99,
    "antes": 299.99,
@@ -180,42 +216,6 @@
    "imagem": "http://images9.kabum.com.br/produtos/fotos/949779/mouse-gamer-sem-fio-ajazz-aj139-v2-12-000-dpi-base-de-carregamento-rgb-3-modos-preto-ajazz-mouse-aj139-v2-mc-bk_1782821211_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-14T14:00-03:00"
-  },
-  {
-   "nome": "Water Cooler MACH1 POLAR ARGB, 360mm, AMD e Intel, Branco - IRV360WH",
-   "preco": 789.99,
-   "antes": 859.99,
-   "link": "https://www.awin1.com/pclick.php?p=44745526986&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/912527/water-cooler-mach1-polar-argb-360mm-amd-e-intel-branco-irv360wh_1778590482_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-13T04:30-03:00"
-  },
-  {
-   "nome": "Water Cooler Corsair NAUTILUS 360, ARGB, 360mm, AMD e Intel, Branco - CW-9060095-WW",
-   "preco": 659.99,
-   "antes": 759.99,
-   "link": "https://www.awin1.com/pclick.php?p=44192253593&a=3165278&m=17729",
-   "imagem": "http://images2.kabum.com.br/produtos/fotos/688182/water-cooler-corsair-nautilus-360-argb-360mm-amd-e-intel-branco-cw-9060095-ww_1744725290_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-13T04:30-03:00"
-  },
-  {
-   "nome": "Water Cooler MSI MAG Coreliquid A13, ARGB, 240mm, Intel e AMD, Branco - MAG CORELIQUID A13 240 WHITE",
-   "preco": 389.99,
-   "antes": 459.9,
-   "link": "https://www.awin1.com/pclick.php?p=40820108996&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/679306/water-cooler-msi-mag-coreliquid-a13-argb-240mm-intel-e-amd-branco-mag-coreliquid-a13-240-white_1738097306_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-13T04:30-03:00"
-  },
-  {
-   "nome": "Water Cooler Tryx PANORAMA 360mm, com tela AMOLED, AMD e Intel, Branco - L-P360L-AM3M-G0W",
-   "preco": 1399.99,
-   "antes": 1709.99,
-   "link": "https://www.awin1.com/pclick.php?p=46531321367&a=3165278&m=17729",
-   "imagem": "http://images8.kabum.com.br/produtos/fotos/885198/water-cooler-tryx-panorama-360mm-com-tela-amoled-amd-e-intel-branco-l-p360l-am3m-g0w_1764073585_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-13T04:30-03:00"
   }
  ]
 }
