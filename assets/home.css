@@ -31,15 +31,6 @@ section.block .cab h2{margin:0}
 .lista.destaque .card:first-child .txt{gap:12px}
 .lista.destaque .card:first-child h3{font-size:clamp(24px,3.2vw,34px);line-height:1.15}
 .lista.destaque .card:first-child p{display:block;font-size:16px;color:#B7C3DA}
-footer.fim{border-top:1px solid #1B2A4A;background:#0A1222;padding:48px 0 32px;color:#9AA8C2;font-size:15px}
-.fim .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
-.fim .brand{margin-bottom:12px}
-.fim p{margin:0;max-width:40ch}
-.fim h2{font-size:16px;margin:0 0 6px;letter-spacing:0}
-.fim nav a{display:flex;align-items:center;min-height:40px;color:#C9D4E8;text-decoration:none}
-.fim nav a:hover{color:#fff;text-decoration:underline}
-.fim .aviso{grid-column:1/-1;max-width:none;border-top:1px solid #1B2A4A;padding-top:20px;font-size:13px}
-:focus-visible{outline:3px solid #7CC2FF;outline-offset:3px}
 @media (max-width:760px){
 .abre .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0;min-height:0}
 .abre .mp{order:-1;margin:0 -20px;min-height:0;height:250px}
@@ -54,9 +45,5 @@ section.block{padding:36px 0}
 .lista .card h3{font-size:16px}
 .lista.destaque .card:first-child{flex-direction:column;align-items:stretch;gap:14px;padding-bottom:20px}
 .lista.destaque .card:first-child img{width:100%}
-.fim .wrap{grid-template-columns:1fr 1fr}
-.fim .sobre{grid-column:1/-1}
 }
-@media (max-width:520px){header.top .wrap{flex-wrap:nowrap;padding-left:14px;padding-right:10px}header.top .brand{font-size:16px;gap:8px;white-space:nowrap}nav.menu a[aria-current],nav.menu a[href="sobre.html"]{display:none}nav.menu{flex-wrap:nowrap;gap:0}nav.menu a{padding:10px}}
 @media (prefers-reduced-motion:no-preference){.trilho{scroll-behavior:smooth}}
-@media (max-width:350px){header.top .brand img{width:32px;height:32px}header.top .brand{font-size:14px}nav.menu a{padding:10px 7px;font-size:14px}}
