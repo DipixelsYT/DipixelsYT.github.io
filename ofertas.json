@@ -1,6 +1,96 @@
 {
- "atualizado": "2026-12-22T03:00-03:00",
+ "atualizado": "2026-12-22T13:33-03:00",
  "ofertas": [
+  {
+   "nome": "Fonte Antec Neoeco Ne850g M White, 850w, 80 Plus, Gold, Branco - NE850G M WHITE",
+   "preco": 799.99,
+   "antes": 1099.99,
+   "link": "https://www.awin1.com/pclick.php?p=43741076163&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/679520/fonte-antec-neoeco-ne850g-m-white-850w-80-plus-gold-branco-ne850g-m-white_1734958060_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-22T13:33-03:00"
+  },
+  {
+   "nome": "Processador Intel Core i9-14900, 2.0GHz (5.80 GHz Max Turbo), Cache 36MB, 24 Núcleos, 32 Threads, LGA 1700, Com Vídeo In",
+   "preco": 2999.99,
+   "antes": 4149.99,
+   "link": "https://www.awin1.com/pclick.php?p=42134800173&a=3165278&m=17729",
+   "imagem": "http://images1.kabum.com.br/produtos/fotos/904661/processador-intel-core-i9-14900-ate-5-80-ghz-cache-36mb-nucleos-24-threads-32-uhd-graphics-770-bx8071514900_1754309090_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-22T13:33-03:00"
+  },
+  {
+   "nome": "Air Cooler MACH1 ECHO DIGITAL, AMD e Intel, 120mm, Preto - P50i DIG",
+   "preco": 129.99,
+   "antes": 186.99,
+   "link": "https://www.awin1.com/pclick.php?p=44745526992&a=3165278&m=17729",
+   "imagem": "http://images4.kabum.com.br/produtos/fotos/912554/air-cooler-mach1-echo-digital-amd-e-intel-120mm-preto-p50i-dig_1777307984_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-22T13:33-03:00"
+  },
+  {
+   "nome": "Air Cooler Gamer Husky Alisius 200, ARGB, AMD/ INTEL, 120mm, 220W - HAC200PT",
+   "preco": 102.99,
+   "antes": 149.99,
+   "link": "https://www.awin1.com/pclick.php?p=43742371979&a=3165278&m=17729",
+   "imagem": "http://images3.kabum.com.br/produtos/fotos/909143/air-cooler-argb-husky-alisius-200-amd-intel-120mm-220w-hac200pt_1768919829_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-22T13:33-03:00"
+  },
+  {
+   "nome": "Headset Gamer Redragon Zeus Lite P3, Drivers 53mm, PC PS5 Xbox, Preto - H510-LT",
+   "preco": 169.99,
+   "antes": 249.99,
+   "link": "https://www.awin1.com/pclick.php?p=40854197449&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/727786/headset-gamer-redragon-zeus-lite-p3-preto-h510-lt_1742815481_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-22T13:33-03:00"
+  },
+  {
+   "nome": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
+   "preco": 1199.99,
+   "antes": 1999.99,
+   "link": "https://www.awin1.com/pclick.php?p=43152717431&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/922166/memoria-ram-husky-impulse-16gb-3200mhz-ddr4-cl22-preto-hrm001163222pt_1763123037_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-22T13:33-03:00"
+  },
+  {
+   "nome": "Air Cooler MACH1 BOREAL, Digital, AMD e Intel, 100mm, Preto - B40S-DIG-BK-V2",
+   "preco": 109.99,
+   "antes": 185.99,
+   "link": "https://www.awin1.com/pclick.php?p=44735595136&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/912546/air-cooler-mach1-boreal-digital-amd-e-intel-100mm-preto-b40s-dig-bk-v2_1777289195_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-22T13:33-03:00"
+  },
+  {
+   "nome": "Headset Gamer Fifine Ampligame H6X, RGB, 7.1 Surround, 50mm, USB, PC, Móvel e Console, Preto - H6X",
+   "preco": 229.99,
+   "antes": 399.99,
+   "link": "https://www.awin1.com/pclick.php?p=46326907794&a=3165278&m=17729",
+   "imagem": "http://images9.kabum.com.br/produtos/fotos/529719/headset-gamer-fifine-ampligame-h6x-rgb-7-1-surround-50mm-usb-pc-movel-e-console-preto-h6x_1721141417_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-22T13:33-03:00"
+  },
+  {
+   "nome": "Air Cooler MACH1 ARTIC, Digital, ARGB, AMD e Intel, 120mm, Preto - B60-DIG-ARGB V2",
+   "preco": 169.99,
+   "antes": 299.99,
+   "link": "https://www.awin1.com/pclick.php?p=44751051209&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/912548/air-cooler-mach1-artic-digital-argb-amd-e-intel-120mm-preto-b60-dig-argb-v2_1777291508_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-22T13:33-03:00"
+  },
+  {
+   "nome": "Mouse Gamer sem Fio Attack Shark X6 Ultraleve com Base de Carregamento Magnético RGB, Tri-Mode, 26.000 DPI, Sensor Óptic",
+   "preco": 209.99,
+   "antes": 399.99,
+   "link": "https://www.awin1.com/pclick.php?p=43645009313&a=3165278&m=17729",
+   "imagem": "http://images4.kabum.com.br/produtos/fotos/904354/mouse-gamer-sem-fio-attack-shark-x6-black_1767895849_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-22T13:33-03:00"
+  },
   {
    "nome": "Teclado Mecânico Gamer Attack Shark M86, 75% Compacto, RGB, Star Black, Preto - AS-M86-STAR-BK",
    "preco": 189.99,
@@ -126,96 +216,6 @@
    "imagem": "http://images5.kabum.com.br/produtos/fotos/904345/mouse-gamer-sem-fio-attack-shark-x11-com-dock-black_1767892101_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-21T19:27-03:00"
-  },
-  {
-   "nome": "Headset Gamer Sem Fio Quantum 360 Wireless Jbl, Preto - 28913840",
-   "preco": 399.99,
-   "antes": 817.99,
-   "link": "https://www.awin1.com/pclick.php?p=40126867791&a=3165278&m=17729",
-   "imagem": "http://images5.kabum.com.br/produtos/fotos/670665/headset-gamer-sem-fio-quantum-360-wireless-jbl-preto-28913840_1735646800_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-21T19:27-03:00"
-  },
-  {
-   "nome": "Mouse Gamer HyperX Pulsefire Core RGB 6200 DPI - 4P4F8AA",
-   "preco": 129.99,
-   "antes": 299.99,
-   "link": "https://www.awin1.com/pclick.php?p=45483875599&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/98696/mouse-gamer-hyperx-pulsefire-core-rgb-6200-dpi-4p4f8aa_1770064915_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-21T19:27-03:00"
-  },
-  {
-   "nome": "Placa de Vídeo Asus Dual RTX 5070 NVIDIA GeForce, 12GB, GDDR7 - DUAL-RTX5070-O12G",
-   "preco": 6999.99,
-   "antes": 7999.99,
-   "link": "https://www.awin1.com/pclick.php?p=47004138783&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/1076357/placa-de-video-asus-dual-nvidia-geforce-rtx-5070-12gb-gddr7-dual-rtx5070-o12g_1795544442_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-19T04:01-03:00"
-  },
-  {
-   "nome": "Placa de Vídeo Gigabyte RX 9070 Gaming OC AMD Radeon, 16GB, GDDR6, 256 bit, OpenGL 4.6 - GV-R9070GAMING OC-16GD",
-   "preco": 6799.99,
-   "antes": 7999.99,
-   "link": "https://www.awin1.com/pclick.php?p=46674386817&a=3165278&m=17729",
-   "imagem": "http://images0.kabum.com.br/produtos/fotos/734680/placa-de-video-gigabyte-rx-9070-gaming-oc-amd-radeon-16gb-gddr6-256-bit-opengl-4-6-gv-r9070gaming-oc-16gd_1748259082_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-19T04:01-03:00"
-  },
-  {
-   "nome": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - Z",
-   "preco": 3799.99,
-   "antes": 4728.81,
-   "link": "https://www.awin1.com/pclick.php?p=46455452679&a=3165278&m=17729",
-   "imagem": "http://images2.kabum.com.br/produtos/fotos/1078272/placa-de-video-nvidia-zotac-rtx-5060-8gb-twin-edge-oc-gddr7-128bits-zotac-zt-b50600h-10a_1792583156_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-19T04:01-03:00"
-  },
-  {
-   "nome": "Placa de Vídeo MSI RTX 5060 Ventus 2X OC White NVIDIA GeForce, 8GB, GDDR7, Dual Fan, Branco - G5060-8V2CW",
-   "preco": 3999.99,
-   "antes": 4999.99,
-   "link": "https://www.awin1.com/pclick.php?p=46455452680&a=3165278&m=17729",
-   "imagem": "http://images5.kabum.com.br/produtos/fotos/1078275/placa-de-video-nvidia-msi-rtx-5060-8gb-gddr7-128bits-ventus-2x-oc-white-msi-912-v537-018_1792671276_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-19T04:01-03:00"
-  },
-  {
-   "nome": "Placa de Vídeo Asus Dual NVIDIA GeForce RTX 5060 Ti, 8GB, GDDR7 - DUAL-RTX5060TI-O8G",
-   "preco": 3999.99,
-   "antes": 4999.99,
-   "link": "https://www.awin1.com/pclick.php?p=47072328630&a=3165278&m=17729",
-   "imagem": "http://images5.kabum.com.br/produtos/fotos/1076355/placa-de-video-asus-dual-nvidia-geforce-rtx-5060-ti-8gb-gddr7-dual-rtx5060ti-o8g_1794493402_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-19T04:01-03:00"
-  },
-  {
-   "nome": "Memória RAM Kingston Fury Beast, RGB, 128GB (4x32GB), 3600MHz, DDR4, CL17, Preto - KF436C18BB2AK4/128",
-   "preco": 10999.99,
-   "antes": 13999.99,
-   "link": "https://www.awin1.com/pclick.php?p=44684331306&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/480547/memoria-kingston-fury-beast-rgb-128gb-4x32gb-3600mhz-ddr4-cl17-preto-kf436c18bb2ak4-128_1699285635_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-19T04:01-03:00"
-  },
-  {
-   "nome": "Headset Gamer Sem Fio JBL Quantum 950 Wireless, com Base Dock Station e Bateria Dupla, Preto - JBLQTUM950BLK",
-   "preco": 1499.99,
-   "antes": 2099.99,
-   "link": "https://www.awin1.com/pclick.php?p=43361736698&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/985056/headset-gamer-sem-fio-jbl-quantum-950-com-microfone-preto-jblqtum950blk_1764703233_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-19T04:01-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Sem Fio Corsair SCIMITAR ELITE SE, RGB, 16 Botões, 33000DPI, Preto - CH-9314014-WW",
-   "preco": 749.99,
-   "antes": 1249.99,
-   "link": "https://www.awin1.com/pclick.php?p=45642052365&a=3165278&m=17729",
-   "imagem": "http://images4.kabum.com.br/produtos/fotos/882804/mouse-gamer-sem-fio-corsair-scimitar-elite-se-rgb-16-botoes-33000dpi-preto-ch-9314014-ww_1753127475_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-19T04:01-03:00"
   }
  ]
 }
