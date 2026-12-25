@@ -1,6 +1,42 @@
 {
- "atualizado": "2026-12-24T15:29-03:00",
+ "atualizado": "2026-12-24T22:09-03:00",
  "ofertas": [
+  {
+   "nome": "Mouse Gamer Sem Fio Logitech G PRO 2 com Lightspeed, RGB Lightsync, Ambidestro, 4 Botões Programáveis, DPI de 32K, Preto",
+   "preco": 719.99,
+   "antes": 899.99,
+   "link": "https://www.awin1.com/pclick.php?p=39568061706&a=3165278&m=17729",
+   "imagem": "http://images4.kabum.com.br/produtos/fotos/652884/mouse-gamer-sem-fio-logitech-g-pro-2-com-lightspeed-rgb-lightsync-ambidestro-4-botoes-programaveis-dpi-de-32k-preto-910-007294_1779308655_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-24T22:09-03:00"
+  },
+  {
+   "nome": "Headset Gamer Sem Fio Corsair Void Elite Wireless, RGB, Surround 7.1, Drivers 50mm, Carbono - CA-9011201-NA",
+   "preco": 499.99,
+   "antes": 749.99,
+   "link": "https://www.awin1.com/pclick.php?p=43690690266&a=3165278&m=17729",
+   "imagem": "http://images0.kabum.com.br/produtos/fotos/112850/headset-gamer-sem-fio-corsair-void-elite-rgb-som-surround-7-1-drivers-50mm-carbon-ca-9011201-na_1590608780_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-24T22:09-03:00"
+  },
+  {
+   "nome": "Headset Gamer Sem Fio JBL Quantum 360X, Drivers 40mm, Preto - 28913694 - JBLQ360XWLBLKGRN",
+   "preco": 529.99,
+   "antes": 899.99,
+   "link": "https://www.awin1.com/pclick.php?p=44904262733&a=3165278&m=17729",
+   "imagem": "http://images3.kabum.com.br/produtos/fotos/468473/headset-gamer-sem-fio-jbl-quantum-360-drivers-40mm-preto-28913694-jblquantum360xblk_1688497000_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-24T22:09-03:00"
+  },
+  {
+   "nome": "Headset Gamer Corsair HS35 v2, Preto e Azul - CA-9011383-NA",
+   "preco": 159.99,
+   "antes": 327.99,
+   "link": "https://www.awin1.com/pclick.php?p=42822431854&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/885388/headset-gamer-corsair-hs35-v2-preto-e-azul-ca-9011383-na_1753362363_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-24T22:09-03:00"
+  },
   {
    "nome": "Processador Intel Core Ultra 7 265K, 3.9GHz (5.5GHz Turbo), Cache 30MB, 20 Núcleos, 20 Threads, LGA 1851, Com Vídeo Inte",
    "preco": 1999.99,
@@ -146,15 +182,6 @@
    "quando": "2026-12-23T22:15-03:00"
   },
   {
-   "nome": "Mouse Gamer Sem Fio Logitech G PRO 2 com Lightspeed, RGB Lightsync, Ambidestro, 4 Botões Programáveis, DPI de 32K, Preto",
-   "preco": 719.99,
-   "antes": 899.99,
-   "link": "https://www.awin1.com/pclick.php?p=39568061706&a=3165278&m=17729",
-   "imagem": "http://images4.kabum.com.br/produtos/fotos/652884/mouse-gamer-sem-fio-logitech-g-pro-2-com-lightspeed-rgb-lightsync-ambidestro-4-botoes-programaveis-dpi-de-32k-preto-910-007294_1779308655_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-23T17:29-03:00"
-  },
-  {
    "nome": "Headset Gamer Redragon Zeus Lite P3, Drivers 53mm, PC PS5 Xbox, Preto - H510-LT",
    "preco": 189.99,
    "antes": 249.99,
@@ -187,33 +214,6 @@
    "antes": 3599.99,
    "link": "https://www.awin1.com/pclick.php?p=45376336702&a=3165278&m=17729",
    "imagem": "http://images2.kabum.com.br/produtos/fotos/996572/placa-de-video-husky-alpha-rtx-3060-hvg023060_1772198737_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-23T17:29-03:00"
-  },
-  {
-   "nome": "Headset Gamer Sem Fio Havit Fuxi H3, 7.1 surround, Driver 40mm, Bluetooth e USB, Preto - Fuxi-H3 Black",
-   "preco": 199.99,
-   "antes": 299.99,
-   "link": "https://www.awin1.com/pclick.php?p=37466790655&a=3165278&m=17729",
-   "imagem": "http://images4.kabum.com.br/produtos/fotos/519934/headset-gamer-sem-fio-havit-fuxi-h3-7-1-surround-driver-40mm-bluetooth-e-usb-preto-fuxi-h3-black_1706888697_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-23T17:29-03:00"
-  },
-  {
-   "nome": "Headset Gamer Sem Fio Corsair Void Wireless V2, RGB, RGB, Bluetooth, Dolby Atmos, Branco - CA-9011380-WW",
-   "preco": 599.99,
-   "antes": 999.99,
-   "link": "https://www.awin1.com/pclick.php?p=43295648313&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/728816/headset-gamer-corsair-void-wireless-v2-rgb-rgb-bluetooth-dolby-atmos-branco-ca-9011380-ww_1756493706_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-23T17:29-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Sem Fio Redragon Invader Pro, RGB, 10000 DPI, 8 Botões, Wireless, Preto - M719RGB-PRO",
-   "preco": 119.99,
-   "antes": 199.99,
-   "link": "https://www.awin1.com/pclick.php?p=40908991181&a=3165278&m=17729",
-   "imagem": "http://images8.kabum.com.br/produtos/fotos/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-9-botoes-wireless-e-bluetooth-preto-m719rgb-pro_1723134442_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-23T17:29-03:00"
   }
