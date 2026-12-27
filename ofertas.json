@@ -1,6 +1,15 @@
 {
- "atualizado": "2026-12-26T18:33-03:00",
+ "atualizado": "2026-12-27T01:58-03:00",
  "ofertas": [
+  {
+   "nome": "Teclado Gamer Razer Ornata Expert, Retroiluminação RGB, Mecha-Membrane, Preto - RZ03-04470200",
+   "preco": 249.99,
+   "antes": 319.99,
+   "link": "https://www.awin1.com/pclick.php?p=45999032215&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/521046/teclado-gamer-razer-ornata-expert-retroiluminacao-rgb-mecha-membrane-preto-rz0304470200r3u_1785873501_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-27T01:58-03:00"
+  },
   {
    "nome": "Kit Gamer Redragon RGB, Headset Lamia 2, Drivers 40mm + Teclado Kumara, Switch Outemu Brown, ABNT2 + Mouse Cobra, 12400 ",
    "preco": 399.99,
@@ -189,33 +198,6 @@
    "imagem": "http://images7.kabum.com.br/produtos/fotos/405787/headset-gamer-havit-h2002d-drivers-53mm-p3-xbox-one-e-ps4-rosa-hv-h2002p_1775654577_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-24T15:29-03:00"
-  },
-  {
-   "nome": "Placa de Vídeo MSI RTX 5060 Ti 8G GAMING TRIO OC NVIDIA GeForce, 8GB GDDR7, 128-bit, 2662 MHz, FP4 e DLSS 4, Ray Tracing",
-   "preco": 4399.99,
-   "antes": 5000.0,
-   "link": "https://www.awin1.com/pclick.php?p=45377075302&a=3165278&m=17729",
-   "imagem": "http://images4.kabum.com.br/produtos/fotos/751904/placa-de-video-msi-geforce-rtx-5060-ti-8g-gaming-trio-oc-g506t-8gtc_1744743914_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-23T22:15-03:00"
-  },
-  {
-   "nome": "Placa Mãe Gigabyte H610M K DDR4, Intel LGA 1700, Micro ATX, DDR4, HDMI, M.2 - 9MH610MK-00-20",
-   "preco": 499.99,
-   "antes": 597.9,
-   "link": "https://www.awin1.com/pclick.php?p=46369901583&a=3165278&m=17729",
-   "imagem": "http://images8.kabum.com.br/produtos/fotos/636798/placa-mae-gigabyte-h610m-k-ddr4-intel-lga-1700-micro-atx-ddr4-hdmi-m-2-9mh610mk-00-20_1750790020_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-23T22:15-03:00"
-  },
-  {
-   "nome": "Teclado Magnético Gamer Attack Shark X60 HE, 60%, Rapid Trigger, 8000Hz, 0.01ms, Moonlight, Cinza/Branco - AS-X60HE-MN",
-   "preco": 249.99,
-   "antes": 299.99,
-   "link": "https://www.awin1.com/pclick.php?p=46923225249&a=3165278&m=17729",
-   "imagem": "http://images0.kabum.com.br/produtos/fotos/904400/teclado-magnetico-attack-shark-x60-he-moonlight_1771357730_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-23T22:15-03:00"
   }
  ]
 }
