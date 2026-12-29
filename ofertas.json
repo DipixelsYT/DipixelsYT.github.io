@@ -1,6 +1,69 @@
 {
- "atualizado": "2026-12-28T19:10-03:00",
+ "atualizado": "2026-12-29T03:32-03:00",
  "ofertas": [
+  {
+   "nome": "Cooler FAN Thermaltake TT UX200 Aircooler, 120mm, ARGB - CL-P065-AL12SW-A",
+   "preco": 199.99,
+   "antes": 255.9,
+   "link": "https://www.awin1.com/pclick.php?p=40911809017&a=3165278&m=17729",
+   "imagem": "http://images2.kabum.com.br/produtos/fotos/128332/cooler-fan-thermaltake-tt-ux200-aircooler-120mm-argb-cl-p065-al12sw-a_1600775187_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-29T03:32-03:00"
+  },
+  {
+   "nome": "Fone de Ouvido Infantil JBL Junior Free, Sem Fio, Bluetooth, Limite de Volume 85dB, Salmão - JBLJRFREEPEABR",
+   "preco": 299.9,
+   "antes": 419.99,
+   "link": "https://www.awin1.com/pclick.php?p=46868973898&a=3165278&m=17729",
+   "imagem": "http://images3.kabum.com.br/produtos/fotos/1085183/fone-de-ouvido-infantil-jbl-junior-free-sem-fio-bluetooth-limite-de-volume-85db-salmao-jbljrfreepeabr_1794430618_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-29T03:32-03:00"
+  },
+  {
+   "nome": "Water Cooler NZXT Kraken Elite 240 RGB, 240mm, AMD/Intel, Preto - RL-KR24E-B1",
+   "preco": 999.99,
+   "antes": 1669.9,
+   "link": "https://www.awin1.com/pclick.php?p=37335180725&a=3165278&m=17729",
+   "imagem": "http://images7.kabum.com.br/produtos/fotos/415807/water-cooler-nzxt-kraken-elite-240-rgb-240mm-c-display-rgb-controller-e-rgb-fans-preto-rl-kr24e-b1_1687196284_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-29T03:32-03:00"
+  },
+  {
+   "nome": "Water Cooler NZXT Kraken Elite 280, 280mm, AMD/Intel, Preto - RL-KN28E-B1",
+   "preco": 999.99,
+   "antes": 1679.9,
+   "link": "https://www.awin1.com/pclick.php?p=38070495698&a=3165278&m=17729",
+   "imagem": "http://images4.kabum.com.br/produtos/fotos/415804/water-cooler-nzxt-kraken-elite-280-280mm-c-display-e-radiator-fans-preto-rl-kn28e-b1_1686341459_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-29T03:32-03:00"
+  },
+  {
+   "nome": "Mouse Gamer Sem Fio Logitech G502 X Plus, RGB, 25600 DPI, 13 Botões, Switch, Preto - 910-006161",
+   "preco": 729.99,
+   "antes": 1299.99,
+   "link": "https://www.awin1.com/pclick.php?p=42962092735&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/388058/mouse-gamer-sem-fio-logitech-g502-x-plus-rgb-25600-dpi-13-botoes-switch-preto-910-006161_1665144500_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-29T03:32-03:00"
+  },
+  {
+   "nome": "Water Cooler NZXT Kraken Elite 280, RGB, 280mm, AMD/Intel, Branco - RL-KR28E-W1",
+   "preco": 999.99,
+   "antes": 1829.9,
+   "link": "https://www.awin1.com/pclick.php?p=38070495700&a=3165278&m=17729",
+   "imagem": "http://images8.kabum.com.br/produtos/fotos/415808/water-cooler-nzxt-kraken-elite-280-rgb-280mm-c-display-rgb-controller-e-rgb-fans-branco-rl-kr28e-w1_1687198946_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-29T03:32-03:00"
+  },
+  {
+   "nome": "Water Cooler NZXT Kraken Elite 240, RGB, 240mm, AMD/Intel, Branco - RL-KR24E-W1",
+   "preco": 999.99,
+   "antes": 1962.99,
+   "link": "https://www.awin1.com/pclick.php?p=38858610070&a=3165278&m=17729",
+   "imagem": "http://images6.kabum.com.br/produtos/fotos/415806/water-cooler-nzxt-kraken-elite-240-rgb-240mm-c-display-rgb-controller-e-rgb-fans-branco-rl-kr24e-w1_1687195961_g.jpg",
+   "loja": "KaBuM!",
+   "quando": "2026-12-29T03:32-03:00"
+  },
   {
    "nome": "Water Cooler Cooler Master Masterliquid PL240 Flux White Edition, RGB, 240mm, AMD/Intel, Branco - MLY-D24M-A23PZ-RW",
    "preco": 499.99,
@@ -153,69 +216,6 @@
    "imagem": "http://images8.kabum.com.br/produtos/fotos/1049978/monitor-gamer-acer-nitro-kg270-p0bi-27-fhd-144hz-1ms-hdmi-preto-um-hx0aa-011_1786447044_g.jpg",
    "loja": "KaBuM!",
    "quando": "2026-12-28T08:00-03:00"
-  },
-  {
-   "nome": "Teclado Magnético Gamer Attack Shark X68 HE, Rapid Trigger, 8000Hz, 0.01mm, 65%, Black, Preto - AS-X68HE-BK",
-   "preco": 279.99,
-   "antes": 399.99,
-   "link": "https://www.awin1.com/pclick.php?p=45896619061&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/904387/teclado-magnetico-gamer-attack-shark-x68-he-rapid-trigger-8000hz-0-01mm-65-black-preto-as-x68he-bk_1772800108_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-28T08:00-03:00"
-  },
-  {
-   "nome": "Monitor Gamer Dell Alienware 27\" AW2726DL, Quad HD, 280Hz, G-Sync, Preto - 210-BWQM",
-   "preco": 1799.99,
-   "antes": 2599.99,
-   "link": "https://www.awin1.com/pclick.php?p=45989541979&a=3165278&m=17729",
-   "imagem": "http://images0.kabum.com.br/produtos/fotos/1065240/monitor-gamer-dell-alienware-27-quad-hd-280hz-g-sync-preto-210-bwqm_1788208376_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-28T08:00-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Sem Fio AJAZZ AJ139 V2, 12.000 DPI, Base de Carregamento RGB, 3 Modos, Branco - AJAZZ-MOUSE-AJ139-V2-MC-WH",
-   "preco": 159.99,
-   "antes": 299.99,
-   "link": "https://www.awin1.com/pclick.php?p=45841780191&a=3165278&m=17729",
-   "imagem": "http://images0.kabum.com.br/produtos/fotos/949780/mouse-gamer-sem-fio-ajazz-aj139-v2-12-000-dpi-base-de-carregamento-rgb-3-modos-branco-ajazz-mouse-aj139-v2-mc-wh_1782821551_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-28T08:00-03:00"
-  },
-  {
-   "nome": "MacBook Pro Apple 16\" Chip M5 Pro, CPU 18 Núcleos, GPU 20 Núcleos, 24GB, SSD 1TB, Prateado - MGE44BZ/A",
-   "preco": 24799.99,
-   "antes": 32999.0,
-   "link": "https://www.awin1.com/pclick.php?p=44722241557&a=3165278&m=17729",
-   "imagem": "http://images7.kabum.com.br/produtos/fotos/1014737/macbook-pro-apple-16-chip-m5-pro-cpu-18-nucleos-gpu-20-nucleos-24gb-ssd-1tb-prateado-mge44bz-a_1773239939_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-27T21:46-03:00"
-  },
-  {
-   "nome": "Mouse Gamer Sem Fio Logitech G PRO X2 SUPERSTRIKE LIGHTSPEED, 61g, Cliques Táteis Personalizáveis, USB-C, Preto e Branco",
-   "preco": 1019.99,
-   "antes": 1500.0,
-   "link": "https://www.awin1.com/pclick.php?p=44815197693&a=3165278&m=17729",
-   "imagem": "http://images6.kabum.com.br/produtos/fotos/1006946/mouse-gamer-sem-fio-logitech-g-pro-x2-superstrike-lightspeed-61g-cliques-tateis-personalizaveis-usb-c-preto-e-branco-910-007775_1781110136_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-27T16:30-03:00"
-  },
-  {
-   "nome": "Headset Gamer JBL Quantum 400, RGB, Drivers 50mm, Preto - 28913166",
-   "preco": 399.99,
-   "antes": 589.9,
-   "link": "https://www.awin1.com/pclick.php?p=45699899806&a=3165278&m=17729",
-   "imagem": "http://images9.kabum.com.br/produtos/fotos/113389/headset-gamer-jbl-quantum-400-rgb-drivers-50mm-preto-28913166_1590502248_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-27T16:30-03:00"
-  },
-  {
-   "nome": "Mouse Gamer sem Fio Attack Shark X3 Tri-Mode, 26.000 DPI, Sensor Óptico PAW3395, 6 Botões Programáveis - Vermelho",
-   "preco": 199.99,
-   "antes": 359.99,
-   "link": "https://www.awin1.com/pclick.php?p=43654384308&a=3165278&m=17729",
-   "imagem": "http://images0.kabum.com.br/produtos/fotos/904360/mouse-gamer-sem-fio-attack-shark-x3-sensor-pixart-3395-26-000-dpi-ultra-leve-49g-tri-mode-vermelho_1767978504_g.jpg",
-   "loja": "KaBuM!",
-   "quando": "2026-12-27T16:30-03:00"
   }
  ]
 }
